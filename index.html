@@ -1,0 +1,3160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silver Jewellery Export Intelligence Platform · India</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ===================================================================
+   SILVER JEWELLERY EXPORT INTELLIGENCE PLATFORM
+   Palette: Deep Charcoal, Brushed Silver, Pearl White, Champagne Gold
+   =================================================================== */
+:root {
+  --bg:       #121418;
+  --bg2:      #181b20;
+  --bg3:      #1e2228;
+  --card:     #20242b;
+  --card2:    #262b33;
+  --border:   rgba(192,192,192,0.14);
+  --border2:  rgba(192,192,192,0.26);
+  --ink:      #f7f7f5;
+  --ink2:     #c4c7cc;
+  --ink3:     #8d969f;
+  --gold:     #c5a46d;
+  --gold2:    #e0c389;
+  --goldbg:   rgba(197,164,109,0.09);
+  --goldbrd:  rgba(197,164,109,0.30);
+  --silver:   #c0c0c0;
+  --silver2:  #eceef0;
+  --silverbg: rgba(192,192,192,0.08);
+  --green:    #4caf7d;
+  --greenbg:  rgba(76,175,125,0.10);
+  --red:      #e05252;
+  --redbg:    rgba(224,82,82,0.10);
+  --amber:    #e8a838;
+  --amberbg:  rgba(232,168,56,0.10);
+  --shadow:   0 8px 32px rgba(0,0,0,0.45);
+  --radius:   12px;
+  --radius-sm:8px;
+}
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html, body { margin: 0; scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  overflow-x: hidden;
+  font-variant-numeric: tabular-nums;
+}
+h1,h2,h3,h4 { font-family: 'Montserrat', 'Inter', sans-serif; margin: 0; line-height: 1.15; font-weight: 700; letter-spacing: -0.02em; }
+h1 { font-size: clamp(28px,5vw,52px); }
+h2 { font-size: clamp(20px,3vw,28px); }
+h3 { font-size: 17px; }
+h4 { font-size: 13px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink3); }
+p { margin: 0 0 10px; }
+a { color: var(--gold); }
+
+/* ── LAYOUT ── */
+.wrap { max-width: 1360px; margin: 0 auto; padding: 0 max(20px,4vw); }
+
+/* ── HEADER / HERO ── */
+.hero {
+  background: linear-gradient(135deg, #0a0a0a 0%, #161614 50%, #0f0e0a 100%);
+  border-bottom: 1px solid var(--border);
+  padding: clamp(32px,6vw,72px) max(20px,4vw);
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 60% 60% at 80% 50%, rgba(201,168,76,0.07) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 80% at 20% 20%, rgba(192,192,192,0.04) 0%, transparent 60%);
+  pointer-events: none;
+}
+.hero-inner {
+  max-width: 1360px; margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0,1.2fr) minmax(0,0.8fr);
+  gap: clamp(24px,5vw,64px);
+  align-items: center;
+  position: relative;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--goldbg); border: 1px solid var(--goldbrd);
+  border-radius: 999px; padding: 5px 14px;
+  font-size: 12px; font-weight: 600; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--gold);
+  margin-bottom: 20px;
+}
+.hero-badge::before { content:'◆'; font-size: 8px; }
+.hero h1 { color: var(--silver2); margin-bottom: 16px; }
+.hero h1 span { color: var(--gold2); }
+.hero-sub { font-size: 16px; color: var(--ink2); max-width: 42em; margin-bottom: 28px; }
+.hero-meta { font-size: 12px; color: var(--ink3); }
+
+/* Live export label */
+.export-label {
+  background: var(--card);
+  border: 1px solid var(--border2);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  box-shadow: var(--shadow), 0 0 0 1px rgba(201,168,76,0.08);
+  position: relative;
+}
+.export-label::before {
+  content: 'LIVE EXPORT SUMMARY';
+  position: absolute; top: -11px; left: 20px;
+  background: var(--gold); color: #000;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.1em;
+  padding: 2px 10px; border-radius: 4px;
+}
+.label-header {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  border-bottom: 1px solid var(--border); padding-bottom: 14px; margin-bottom: 14px;
+}
+.label-brand { font-size: 18px; font-weight: 800; color: var(--silver2); }
+.label-hs { font-size: 11px; color: var(--ink3); margin-top: 2px; }
+.gi-stamp {
+  flex: none; width: 68px; height: 68px; border-radius: 50%;
+  border: 2px solid var(--gold);
+  display: grid; place-items: center; text-align: center;
+  font-size: 10px; font-weight: 700; color: var(--gold);
+  line-height: 1.2; transform: rotate(-8deg);
+}
+.label-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px;
+}
+.lkv span { display: block; font-size: 11px; color: var(--ink3); }
+.lkv b { font-size: 16px; font-weight: 700; color: var(--silver2); }
+.lkv b.gold { color: var(--gold2); font-size: 20px; }
+.lkv b.red { color: var(--red); }
+.lkv b.green { color: var(--green); }
+
+/* ── NAV TABS ── */
+.nav-bar {
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 100;
+}
+.nav-tabs {
+  display: flex; gap: 2px; overflow-x: auto;
+  padding: 0 max(20px,4vw);
+  scrollbar-width: none;
+}
+.nav-tabs::-webkit-scrollbar { display: none; }
+.nav-tab {
+  display: flex; align-items: center; gap: 8px;
+  padding: 14px 18px;
+  font-size: 13px; font-weight: 600;
+  color: var(--ink3);
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  white-space: nowrap;
+  transition: color .2s, border-color .2s;
+  cursor: pointer; background: none; border-top: none; border-left: none; border-right: none;
+  font-family: inherit;
+}
+.nav-tab:hover { color: var(--ink2); }
+.nav-tab.active { color: var(--gold2); border-bottom-color: var(--gold); }
+.tab-num {
+  width: 22px; height: 22px; border-radius: 50%;
+  background: var(--card); color: var(--ink3);
+  display: grid; place-items: center; font-size: 11px; font-weight: 700;
+  flex: none;
+}
+.nav-tab.active .tab-num { background: var(--gold); color: #000; }
+
+/* ── PANELS ── */
+.panels { padding: clamp(24px,4vw,48px) max(20px,4vw); }
+.panel { display: none; }
+.panel.active { display: block; }
+
+/* ── CARDS / BOXES ── */
+.card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 20px 22px;
+}
+.card.gold-accent { border-color: var(--goldbrd); background: linear-gradient(135deg, var(--card) 0%, rgba(201,168,76,0.04) 100%); }
+.card.silver-accent { border-color: rgba(192,192,192,0.2); }
+.card.green-accent { border-color: rgba(76,175,125,0.25); background: var(--greenbg); }
+.card.red-accent { border-color: rgba(224,82,82,0.25); background: var(--redbg); }
+.card.amber-accent { border-color: rgba(240,168,48,0.25); background: var(--amberbg); }
+.card-title { margin-bottom: 14px; }
+.card-title h3 { color: var(--silver2); }
+.card-title p { font-size: 13px; color: var(--ink3); margin: 4px 0 0; }
+
+.cols { display: grid; gap: 20px; }
+.cols-2 { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.cols-3 { grid-template-columns: repeat(3, minmax(0,1fr)); }
+.cols-4 { grid-template-columns: repeat(4, minmax(0,1fr)); }
+@media(max-width:900px) { .cols-4 { grid-template-columns: repeat(2,1fr); } .cols-3 { grid-template-columns: 1fr 1fr; } }
+@media(max-width:640px) { .cols-2,.cols-3,.cols-4 { grid-template-columns: 1fr; } .hero-inner { grid-template-columns: 1fr; } }
+
+/* ── KPI CARDS ── */
+.kpi-row { display: grid; grid-template-columns: repeat(auto-fit,minmax(170px,1fr)); gap: 14px; margin-bottom: 20px; }
+.kpi {
+  background: linear-gradient(180deg, var(--card2) 0%, var(--card) 100%);
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--border2);
+  border-radius: var(--radius-sm); padding: 16px 18px;
+  transition: transform .18s ease, border-color .18s ease;
+}
+.kpi:hover { transform: translateY(-2px); border-color: var(--goldbrd); }
+@media print {
+  body { background: #fff !important; color: #111 !important; }
+  .nav-bar, #reset-btn, button, input[type=range] { display: none !important; }
+  .panel { display: block !important; page-break-inside: avoid; margin-bottom: 24px; }
+  .card, .kpi, .export-label { background: #fff !important; border: 1px solid #ccc !important; color: #111 !important; box-shadow: none !important; }
+}
+.kpi .kpi-label { font-size: 11px; color: var(--ink3); font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: 6px; }
+.kpi .kpi-val { font-size: 24px; font-weight: 800; color: var(--silver2); line-height: 1; }
+.kpi .kpi-val.gold { color: var(--gold2); }
+.kpi .kpi-val.green { color: var(--green); }
+.kpi .kpi-val.red { color: var(--red); }
+.kpi .kpi-sub { font-size: 12px; color: var(--ink3); margin-top: 4px; }
+.kpi .kpi-change { font-size: 12px; font-weight: 600; margin-top: 4px; }
+.kpi .kpi-change.up { color: var(--green); }
+.kpi .kpi-change.down { color: var(--red); }
+
+/* ── BADGE / TAG ── */
+.badge {
+  display: inline-block; padding: 2px 10px;
+  border-radius: 999px; font-size: 11px; font-weight: 600; letter-spacing: 0.04em;
+}
+.badge.gold { background: var(--goldbg); color: var(--gold2); border: 1px solid var(--goldbrd); }
+.badge.green { background: var(--greenbg); color: var(--green); border: 1px solid rgba(76,175,125,0.3); }
+.badge.red { background: var(--redbg); color: var(--red); border: 1px solid rgba(224,82,82,0.3); }
+.badge.silver { background: var(--silverbg); color: var(--silver); border: 1px solid rgba(192,192,192,0.2); }
+.badge.amber { background: var(--amberbg); color: var(--amber); border: 1px solid rgba(240,168,48,0.3); }
+
+/* ── SECTION HEADER ── */
+.section-head {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  margin-bottom: 20px; flex-wrap: wrap; gap: 10px;
+}
+.section-head h2 { color: var(--silver2); }
+.section-divider {
+  border: none; border-top: 1px solid var(--border);
+  margin: 32px 0;
+}
+
+/* ── HS LADDER ── */
+.hs-ladder { display: flex; flex-direction: column; gap: 8px; }
+.hs-rung {
+  display: flex; align-items: center; gap: 14px;
+  background: var(--card2); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); padding: 12px 16px;
+  transition: border-color .2s;
+}
+.hs-rung:hover { border-color: var(--goldbrd); }
+.hs-rung.active-rung { border-color: var(--gold); background: var(--goldbg); }
+.hs-code { font-size: 18px; font-weight: 800; color: var(--gold2); font-variant-numeric: tabular-nums; white-space: nowrap; min-width: 90px; }
+.hs-desc { flex: 1; }
+.hs-desc .title { font-size: 14px; font-weight: 600; color: var(--silver2); }
+.hs-desc .sub { font-size: 12px; color: var(--ink3); margin-top: 2px; }
+.hs-indent-0 { margin-left: 0px; }
+.hs-indent-1 { margin-left: 24px; }
+.hs-indent-2 { margin-left: 48px; }
+.hs-indent-3 { margin-left: 72px; }
+
+/* ── TABLE ── */
+.table-wrap { overflow-x: auto; border-radius: var(--radius-sm); border: 1px solid var(--border); }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th { background: var(--bg3); color: var(--ink3); font-size: 11px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; padding: 10px 14px; text-align: right; border-bottom: 1px solid var(--border); white-space: nowrap; }
+th:first-child { text-align: left; }
+td { padding: 10px 14px; border-bottom: 1px solid var(--border); text-align: right; white-space: nowrap; color: var(--ink2); }
+td:first-child { text-align: left; color: var(--ink); font-weight: 600; }
+tr:last-child td { border-bottom: none; }
+tr.highlight td { background: var(--goldbg); color: var(--gold2); }
+tr.highlight td:first-child { color: var(--gold2); }
+tr.top-row td { background: rgba(76,175,125,0.06); }
+
+/* ── CHART ── */
+.chart-container { position: relative; height: 240px; }
+.bar-chart { display: flex; align-items: flex-end; gap: 6px; height: 100%; padding: 8px 0; }
+.bar-wrap { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; height: 100%; justify-content: flex-end; }
+.bar {
+  width: 100%; border-radius: 4px 4px 0 0;
+  min-height: 4px; transition: height .4s cubic-bezier(.4,0,.2,1);
+  position: relative; cursor: pointer;
+}
+.bar:hover::after {
+  content: attr(data-tip);
+  position: absolute; bottom: 105%; left: 50%; transform: translateX(-50%);
+  background: var(--bg3); border: 1px solid var(--border2);
+  padding: 4px 8px; border-radius: 6px; font-size: 11px; color: var(--ink);
+  white-space: nowrap; z-index: 10; pointer-events: none;
+}
+.bar-label { font-size: 10px; color: var(--ink3); text-align: center; font-weight: 600; }
+.bar-val { font-size: 11px; color: var(--ink2); font-weight: 700; }
+.bar-gold { background: linear-gradient(180deg, var(--gold2) 0%, var(--gold) 100%); }
+.bar-silver { background: linear-gradient(180deg, #d8d8d8 0%, #9a9a9a 100%); }
+.bar-dim { background: var(--card2); border: 1px solid var(--border2); }
+.bar-india { background: linear-gradient(180deg, #f0a830 0%, #c9a84c 100%); }
+.bar-green { background: linear-gradient(180deg, #4caf7d 0%, #2d8a5e 100%); }
+
+/* Horizontal bar */
+.hbar-row { display: grid; grid-template-columns: 130px 1fr 60px; align-items: center; gap: 10px; margin: 6px 0; }
+.hbar-label { font-size: 12px; color: var(--ink2); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hbar-track { background: var(--border); border-radius: 4px; height: 18px; overflow: hidden; }
+.hbar-fill { height: 100%; border-radius: 4px; transition: width .4s ease; }
+.hbar-val { font-size: 12px; font-weight: 700; color: var(--ink); text-align: right; }
+
+/* ── INPUTS / CONTROLS ── */
+.input-row { display: flex; align-items: center; gap: 10px; margin: 8px 0; }
+.input-row label { font-size: 13px; font-weight: 600; color: var(--ink2); min-width: 160px; }
+input[type=range] {
+  flex: 1; height: 36px; accent-color: var(--gold);
+  background: transparent; cursor: pointer;
+}
+input[type=range]::-webkit-slider-track { height: 4px; border-radius: 2px; background: var(--border2); }
+input[type=range]::-webkit-slider-thumb { width: 18px; height: 18px; border-radius: 50%; background: var(--gold); border: 2px solid var(--bg); box-shadow: 0 0 0 2px var(--gold); }
+input[type=number], input[type=text], select {
+  background: var(--bg3); border: 1px solid var(--border2);
+  color: var(--ink); border-radius: var(--radius-sm);
+  padding: 8px 12px; font: 14px 'Montserrat', sans-serif;
+  width: 90px; transition: border-color .2s;
+}
+input[type=number]:focus, select:focus { outline: none; border-color: var(--gold); }
+select { width: 100%; cursor: pointer; }
+.form-label { font-size: 12px; font-weight: 600; color: var(--ink3); margin: 12px 0 4px; display: block; }
+
+/* ── SCORECARD ── */
+.score-bar-row { display: flex; align-items: center; gap: 10px; margin: 6px 0; }
+.score-label { font-size: 13px; font-weight: 600; color: var(--ink2); min-width: 90px; }
+.score-track { flex: 1; background: var(--border); border-radius: 4px; height: 24px; overflow: hidden; }
+.score-fill { height: 100%; border-radius: 4px; display: flex; align-items: center; padding-left: 8px; font-size: 12px; font-weight: 700; color: #000; transition: width .4s ease; }
+.score-num { font-size: 14px; font-weight: 800; color: var(--silver2); min-width: 36px; text-align: right; }
+
+/* ── SOURCE NOTE ── */
+.source-note {
+  font-size: 11px; color: var(--ink3);
+  border-top: 1px solid var(--border);
+  padding-top: 10px; margin-top: 14px;
+}
+.source-note span { color: var(--gold); font-weight: 600; }
+
+/* ── VERIFIED / CALCULATED BADGES ── */
+.data-tag {
+  display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: 0.06em;
+  padding: 1px 7px; border-radius: 4px; vertical-align: middle; margin-left: 4px;
+}
+.data-tag.verified { background: var(--greenbg); color: var(--green); border: 1px solid rgba(76,175,125,0.3); }
+.data-tag.calculated { background: var(--goldbg); color: var(--gold); border: 1px solid var(--goldbrd); }
+.data-tag.illustrative { background: var(--amberbg); color: var(--amber); border: 1px solid rgba(240,168,48,0.3); }
+
+/* ── TOOLTIP ── */
+.tooltip-wrap { position: relative; display: inline-block; }
+.tooltip-icon { cursor: help; color: var(--ink3); font-size: 12px; border: 1px solid var(--border2); border-radius: 50%; width: 18px; height: 18px; display: inline-grid; place-items: center; font-weight: 700; vertical-align: middle; margin-left: 4px; }
+.tooltip-text {
+  display: none; position: absolute; bottom: 130%; left: 50%; transform: translateX(-50%);
+  background: var(--bg3); border: 1px solid var(--border2); border-radius: 8px;
+  padding: 8px 12px; font-size: 12px; color: var(--ink2); min-width: 220px; z-index: 20;
+  line-height: 1.5; pointer-events: none;
+}
+.tooltip-wrap:hover .tooltip-text { display: block; }
+
+/* ── FOOTER ── */
+.site-footer {
+  background: var(--bg2); border-top: 1px solid var(--border);
+  padding: 20px max(20px,4vw);
+  font-size: 12px; color: var(--ink3);
+}
+
+/* ── SECTION LABEL ── */
+.subsection { margin: 28px 0 14px; }
+.subsection h3 { color: var(--silver); display: flex; align-items: center; gap: 10px; }
+.subsection h3::after { content:''; flex: 1; height: 1px; background: var(--border); }
+
+/* ── RCA DISPLAY ── */
+.rca-formula {
+  background: var(--bg3); border: 1px solid var(--border);
+  border-radius: var(--radius-sm); padding: 16px 20px;
+  font-size: 15px; color: var(--ink2); line-height: 2;
+}
+.rca-formula .num { font-size: 20px; font-weight: 800; color: var(--gold2); }
+.rca-formula .fraction { display: inline-flex; flex-direction: column; align-items: center; vertical-align: middle; margin: 0 6px; }
+.rca-formula .fraction span { padding: 0 10px; }
+.rca-formula .fraction span:first-child { border-bottom: 2px solid var(--ink3); }
+.rca-meter { margin-top: 14px; display: flex; gap: 0; border-radius: 6px; overflow: hidden; height: 32px; }
+.rca-seg { display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 700; flex: 1; }
+.rca-pointer { margin-top: 6px; display: flex; gap: 0; }
+.rca-pointer-inner { font-size: 20px; }
+
+/* ── PRINT / EXPORT BTN ── */
+.btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 9px 18px; border-radius: 999px;
+  font: 600 13px 'Montserrat', sans-serif;
+  cursor: pointer; transition: all .2s; text-decoration: none;
+  border: 1px solid var(--border2);
+}
+.btn-gold { background: var(--gold); color: #000; border-color: var(--gold); }
+.btn-gold:hover { background: var(--gold2); border-color: var(--gold2); }
+.btn-outline { background: transparent; color: var(--ink2); }
+.btn-outline:hover { background: var(--card2); color: var(--ink); }
+
+/* ── COMPETITOR TABLE ── */
+.rival-badge { display: inline-flex; align-items: center; gap: 5px; }
+.rival-dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
+
+/* ── TIMELINE/TREND MINI CHART ── */
+.sparkline-row { display: flex; align-items: flex-end; gap: 3px; height: 50px; }
+.spark-bar { flex: 1; border-radius: 2px 2px 0 0; min-height: 2px; }
+.spark-year { font-size: 10px; color: var(--ink3); text-align: center; margin-top: 3px; }
+
+/* ── WARNING BOX ── */
+.warning-box {
+  background: var(--amberbg); border: 1px solid rgba(240,168,48,0.3);
+  border-radius: var(--radius-sm); padding: 12px 16px;
+  font-size: 13px; color: var(--amber); display: flex; gap: 10px; align-items: flex-start;
+  margin: 12px 0;
+}
+.warning-box::before { content: '⚠'; flex: none; }
+
+/* ── ANOMALY FLAG ── */
+.anomaly { text-decoration: underline dotted var(--amber); cursor: help; }
+
+/* RESET BTN */
+#reset-btn {
+  background: var(--card2); border: 1px solid var(--border2);
+  color: var(--ink3); border-radius: 999px; padding: 7px 16px;
+  font: 600 12px 'Montserrat',sans-serif; cursor: pointer; transition: all .2s;
+}
+#reset-btn:hover { border-color: var(--gold); color: var(--gold); }
+
+/* Product selector tabs */
+.prod-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.prod-tab {
+  padding: 8px 16px; border: 1px solid var(--border2);
+  border-radius: var(--radius-sm); font-size: 13px; font-weight: 600;
+  color: var(--ink3); cursor: pointer; background: var(--card2); transition: all .2s;
+}
+.prod-tab.active { border-color: var(--gold); color: var(--gold2); background: var(--goldbg); }
+.prod-tab:hover:not(.active) { border-color: var(--border2); color: var(--ink2); }
+/* ── CINEMATIC WELCOME SPLASH ── */
+#welcome-splash {
+  position: fixed; inset: 0; z-index: 99999;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  background: radial-gradient(ellipse at 50% 40%, #1a1c23 0%, #0d0e12 65%, #07080a 100%);
+  color: #f4f4f6; text-align: center; cursor: pointer; overflow: hidden;
+  transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.85s;
+}
+#welcome-splash.hide {
+  opacity: 0; transform: scale(1.04); visibility: hidden; pointer-events: none;
+}
+.splash-ring {
+  position: absolute; border-radius: 50%; pointer-events: none;
+  border: 1px solid rgba(201, 168, 76, 0.16);
+  animation: splashSpin 36s linear infinite;
+}
+.splash-ring.r1 { width: 520px; height: 520px; border-style: dashed; border-color: rgba(192,192,200,0.14); }
+.splash-ring.r2 { width: 680px; height: 680px; animation-direction: reverse; animation-duration: 52s; border-color: rgba(201,168,76,0.12); }
+.splash-ring.r3 { width: 860px; height: 860px; animation-duration: 70s; border-color: rgba(255,255,255,0.05); }
+@keyframes splashSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@keyframes splashFadeUp { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes splashShimmer { 0%,100% { filter: drop-shadow(0 0 14px rgba(201,168,76,0.28)); } 50% { filter: drop-shadow(0 0 28px rgba(201,168,76,0.55)); } }
+.splash-content { position: relative; z-index: 2; max-width: 780px; padding: 32px 24px; animation: splashFadeUp 1s ease-out both; }
+.splash-eyebrow {
+  display: inline-block; font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase;
+  color: #c9a84c; border: 1px solid rgba(201,168,76,0.35); padding: 6px 16px; border-radius: 999px;
+  background: rgba(201,168,76,0.07); margin-bottom: 22px;
+}
+.splash-title {
+  font-size: clamp(2rem, 4.6vw, 3.5rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1.12;
+  background: linear-gradient(135deg, #ffffff 0%, #e2e4e9 45%, #c9a84c 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+  margin-bottom: 18px; animation: splashShimmer 4s ease-in-out infinite;
+}
+.splash-divider {
+  width: 96px; height: 2px; margin: 0 auto 22px;
+  background: linear-gradient(90deg, transparent, #c9a84c, #d4d7dd, transparent);
+}
+.splash-author { font-size: 1.35rem; font-weight: 700; color: #ffffff; letter-spacing: 0.04em; margin-bottom: 6px; }
+.splash-meta { font-size: 0.95rem; color: #b8bcc6; letter-spacing: 0.08em; margin-bottom: 4px; }
+.splash-date { font-size: 0.88rem; color: #c9a84c; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 34px; }
+.splash-btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 15px 36px; border-radius: 999px; border: 1px solid rgba(201,168,76,0.7);
+  background: linear-gradient(135deg, rgba(201,168,76,0.22), rgba(201,168,76,0.08));
+  color: #f7e7b4; font-size: 0.95rem; font-weight: 700; letter-spacing: 0.16em;
+  cursor: pointer; transition: all 0.3s ease; box-shadow: 0 0 28px rgba(201,168,76,0.22);
+}
+.splash-btn:hover {
+  background: linear-gradient(135deg, #c9a84c, #b08d32); color: #0d0e12;
+  transform: translateY(-2px); box-shadow: 0 8px 36px rgba(201,168,76,0.45);
+}
+.splash-hint { margin-top: 16px; font-size: 12px; color: rgba(255,255,255,0.45); letter-spacing: 0.06em; }
+</style>
+</head>
+<body>
+<!-- ── CINEMATIC WELCOME SPLASH ── -->
+<div id="welcome-splash" onclick="enterProject()" role="dialog" aria-label="Welcome Screen">
+  <div class="splash-ring r1"></div>
+  <div class="splash-ring r2"></div>
+  <div class="splash-ring r3"></div>
+  <div class="splash-content">
+    <div class="splash-eyebrow">Trade Analytics &amp; Export Strategy</div>
+    <h1 class="splash-title">HS 711311 Business Export Model</h1>
+    <div class="splash-divider"></div>
+    <div class="splash-author">Ansh Jaiswal</div>
+    <div class="splash-meta">DM271014</div>
+    <div class="splash-date">Submission Date: 04 December 2026</div>
+    <button class="splash-btn" type="button" onclick="event.stopPropagation();enterProject()">ENTER PROJECT &rarr;</button>
+    <div class="splash-hint">Click anywhere to explore the interactive model.</div>
+  </div>
+</div>
+<script>
+function enterProject() {
+  const sp = document.getElementById('welcome-splash');
+  if(sp && !sp.classList.contains('hide')) {
+    sp.classList.add('hide');
+    setTimeout(() => { sp.style.display = 'none'; }, 900);
+  }
+}
+document.addEventListener('keydown', function(e) {
+  const sp = document.getElementById('welcome-splash');
+  if(sp && !sp.classList.contains('hide') && (e.key === 'Enter' || e.key === ' ')) {
+    e.preventDefault();
+    enterProject();
+  }
+});
+</script>
+
+<!-- ══════════════════════════════════════════════════════════════
+     HERO HEADER
+     ══════════════════════════════════════════════════════════════ -->
+<header class="hero">
+  <div class="hero-inner">
+    <div>
+      <div class="hero-badge">India Export Intelligence Platform</div>
+      <h1>Indian <span>Silver Jewellery</span> Export Platform</h1>
+      <p class="hero-sub">A live, interactive seven-module export business intelligence platform for HS 711311 — Silver Jewellery. Built on verified Trade Map, MacMap and session data.</p>
+      <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 18px">
+        <div class="kpi" style="padding:10px 12px"><div class="kpi-label">India Exports</div><div class="kpi-val gold" style="font-size:18px">$1.36B</div><div class="kpi-sub">#2 World (13.8%)</div></div>
+        <div class="kpi" style="padding:10px 12px"><div class="kpi-label">Comp. Edge</div><div class="kpi-val green" style="font-size:18px">RCA 7.4</div><div class="kpi-sub">2.4× World UV</div></div>
+        <div class="kpi" style="padding:10px 12px"><div class="kpi-label">Top Market</div><div class="kpi-val gold" style="font-size:18px">Thailand</div><div class="kpi-sub">3.75/5 · Plan B: DE</div></div>
+        <div class="kpi" style="padding:10px 12px"><div class="kpi-label">Operating Profit</div><div class="kpi-val green" id="hero-op-profit" style="font-size:18px">₹160.38L</div><div class="kpi-sub" id="hero-be">BE: 52 kg/yr</div></div>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px">
+        <span class="badge green" style="padding:5px 12px;font-size:11.5px">★ CONDITIONAL GO: THAILAND · PLAN B: GERMANY</span>
+        <span class="badge gold">HS 711311</span>
+        <span class="badge silver">Trade Map 2025 · MacMap 2026</span>
+      </div>
+      <p class="hero-meta">
+        <button id="reset-btn" onclick="resetAll()">↺ Reset to class example</button>
+      </p>
+    </div>
+
+    <!-- LIVE EXPORT LABEL — updates with every change -->
+    <div class="export-label" id="export-label" aria-live="polite">
+      <div class="label-header">
+        <div>
+          <div style="font-size:11px;color:var(--ink3)">Export plan · 2026–27</div>
+          <div class="label-brand">Indian Silver Jewellery</div>
+          <div class="label-hs">HS 711311 · Of silver, whether or not plated or clad with other precious metal</div>
+        </div>
+        <div class="gi-stamp">INDIA<br>ARTISAN<br>SILVER</div>
+      </div>
+      <div class="label-grid">
+        <div class="lkv"><span>Primary market</span><b id="l-mkt">Thailand</b></div>
+        <div class="lkv"><span>RCA · UV premium</span><b id="l-edge">7.4 · 2.4×</b></div>
+        <div class="lkv"><span>Export volume (kg/yr)</span><b id="l-vol">—</b></div>
+        <div class="lkv"><span>Revenue (USD)</span><b id="l-rev" class="gold">—</b></div>
+        <div class="lkv"><span>Profit (base case)</span><b id="l-prof" class="green">—</b></div>
+        <div class="lkv"><span>Break-even (kg)</span><b id="l-be">—</b></div>
+        <div class="lkv"><span>Worst-case profit</span><b id="l-worst">—</b></div>
+        <div class="lkv"><span>Readiness score</span><b id="l-ready">—</b></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════════════════════════════════════════════════
+     NAVIGATION TABS
+     ══════════════════════════════════════════════════════════════ -->
+<nav class="nav-bar">
+  <div class="nav-tabs">
+    <button class="nav-tab active" data-tab="product" onclick="showTab('product',this)">
+      <span class="tab-num">1</span> Product &amp; Code
+    </button>
+    <button class="nav-tab" data-tab="edge" onclick="showTab('edge',this)">
+      <span class="tab-num">2</span> Prove the Edge
+    </button>
+    <button class="nav-tab" data-tab="markets" onclick="showTab('markets',this)">
+      <span class="tab-num">3</span> Pick the Market
+    </button>
+    <button class="nav-tab" data-tab="volume" onclick="showTab('volume',this)">
+      <span class="tab-num">4</span> How Much
+    </button>
+    <button class="nav-tab" data-tab="money" onclick="showTab('money',this)">
+      <span class="tab-num">5</span> Money &amp; Risk
+    </button>
+    <button class="nav-tab" data-tab="access" onclick="showTab('access',this)">
+      <span class="tab-num">6</span> Can We Get In?
+    </button>
+    <button class="nav-tab" data-tab="executive" onclick="showTab('executive',this)">
+      <span class="tab-num">★</span> Executive Dashboard
+    </button>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════════════════════════
+     PANELS
+     ══════════════════════════════════════════════════════════════ -->
+<main class="panels wrap">
+
+<!-- ───────────────────────────────────────────────────────────────
+     PANEL 1 · PRODUCT & CODE
+     ─────────────────────────────────────────────────────────────── -->
+<section class="panel active" id="panel-product">
+
+  <div class="section-head">
+    <div>
+      <h2>Step 1 · Find the Product's Address</h2>
+      <p style="color:var(--ink3);font-size:13px;margin:4px 0 0">Identify the exact HS code, product scope, and India's export statistics.</p>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <span class="data-tag verified">VERIFIED</span>
+      <span class="data-tag calculated">CALCULATED</span>
+      <span class="data-tag illustrative">ILLUSTRATIVE</span>
+    </div>
+  </div>
+
+  <!-- Product Selector -->
+  <div class="card card-title" style="margin-bottom:20px">
+    <h4 style="margin-bottom:10px">Select Product Form <span class="data-tag illustrative">YOUR CHOICE</span></h4>
+    <div class="prod-tabs">
+      <div class="prod-tab active" onclick="selectProduct('all',this)">All Silver Jewellery (HS 711311)</div>
+      <div class="prod-tab" onclick="selectProduct('studded',this)">Studded (with gemstones)</div>
+      <div class="prod-tab" onclick="selectProduct('plain',this)">Plain / Artisan</div>
+      <div class="prod-tab" onclick="selectProduct('925',this)">925 Sterling Silver</div>
+    </div>
+    <div id="product-note" style="font-size:13px;color:var(--ink3)">
+      <strong style="color:var(--gold2)">HS 711311</strong> covers all silver jewellery whether plain or studded, handmade or machine-made, finished or semi-finished. World trade data is available at the 6-digit level only. India's 8-digit breakdown uses <strong>711311</strong> for silver jewellery. Product form choice affects positioning strategy, unit value, and target market.
+    </div>
+  </div>
+
+  <!-- HS Ladder -->
+  <div class="subsection"><h3>HS Code Classification Ladder</h3></div>
+  <div class="card" style="margin-bottom:20px">
+    <div class="hs-ladder">
+      <div class="hs-rung hs-indent-0">
+        <div class="hs-code">71</div>
+        <div class="hs-desc">
+          <div class="title">Chapter 71 — Natural or cultured pearls, precious/semi-precious stones, precious metals, imitation jewellery, coin</div>
+          <div class="sub">HS Chapter · Source: WTO/HS 2022 Nomenclature</div>
+        </div>
+        <span class="badge silver">Chapter</span>
+      </div>
+      <div class="hs-rung hs-indent-1">
+        <div class="hs-code">7113</div>
+        <div class="hs-desc">
+          <div class="title">Heading 7113 — Articles of jewellery and parts thereof, of precious metal or of metal clad with precious metal</div>
+          <div class="sub">HS Heading · used in Trade Map & MacMap</div>
+        </div>
+        <span class="badge silver">Heading</span>
+      </div>
+      <div class="hs-rung hs-indent-2 active-rung">
+        <div class="hs-code">711311</div>
+        <div class="hs-desc">
+          <div class="title">711311 — Of silver, whether or not plated or clad with other precious metal</div>
+          <div class="sub">6-digit HS Subheading · <strong>This is the primary working level</strong> (Trade Map, MacMap, all countries use this)</div>
+        </div>
+        <span class="badge gold">OUR CODE ★</span>
+      </div>
+      <div class="hs-rung hs-indent-3">
+        <div class="hs-code">71131110</div>
+        <div class="hs-desc">
+          <div class="title">71131110 — Silver jewellery parts / components (India 8-digit)</div>
+          <div class="sub">India national tariff line · relevant for MacMap tariff look-up</div>
+        </div>
+        <span class="badge amber">India 8-digit</span>
+      </div>
+      <div class="hs-rung hs-indent-3">
+        <div class="hs-code">71131190</div>
+        <div class="hs-desc">
+          <div class="title">71131190 — Other silver jewellery (India 8-digit)</div>
+          <div class="sub">India national tariff line — covers majority of finished jewellery exports</div>
+        </div>
+        <span class="badge amber">India 8-digit</span>
+      </div>
+      <div class="hs-rung hs-indent-2" style="border-color:rgba(224,82,82,0.3)">
+        <div class="hs-code" style="color:var(--red)">711320</div>
+        <div class="hs-desc">
+          <div class="title">711320 — Of other precious metal, whether or not plated or clad with precious metal</div>
+          <div class="sub">⚠ Not our code — gold, platinum, palladium jewellery</div>
+        </div>
+        <span class="badge red">EXCLUDED</span>
+      </div>
+      <div class="hs-rung hs-indent-2" style="border-color:rgba(224,82,82,0.3)">
+        <div class="hs-code" style="color:var(--red)">711790</div>
+        <div class="hs-desc">
+          <div class="title">711790 — Imitation jewellery of base metal clad with precious metal</div>
+          <div class="sub">⚠ Not our code — silver-plated base metal (fashion jewellery)</div>
+        </div>
+        <span class="badge red">EXCLUDED</span>
+      </div>
+    </div>
+    <div class="source-note">
+      <span>Classification notes:</span> 711311 combines plain &amp; studded, handmade &amp; machine-made, finished &amp; parts. Unit values ($/kg) may reflect silver weight content, not purely craftsmanship. Silver-plated base metal falls under 711320 / 7117 — different market. Work at 6-digit HS (session instruction); 8-digit for India-specific MacMap tariff lines only.
+    </div>
+  </div>
+
+  <!-- India KPI Row -->
+  <div class="subsection"><h3>India Export KPIs · HS 711311 (2025) <span class="data-tag verified">Trade Map 2025</span></h3></div>
+  <div class="kpi-row">
+    <div class="kpi">
+      <div class="kpi-label">India Export Value</div>
+      <div class="kpi-val gold">$1.36B</div>
+      <div class="kpi-sub">World rank: <strong>#2</strong></div>
+      <div class="kpi-change up">▲ +15.3% vs 2024</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">World Market Share</div>
+      <div class="kpi-val gold">13.8%</div>
+      <div class="kpi-sub">of $9.85B world exports</div>
+      <div class="kpi-change up">▲ Strong position</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">World Rank</div>
+      <div class="kpi-val">#2</div>
+      <div class="kpi-sub">Behind Thailand (#1 at 25.5%)</div>
+      <div class="kpi-change" style="color:var(--amber)">▶ Stable</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">India Unit Value</div>
+      <div class="kpi-val gold">$8,070/kg</div>
+      <div class="kpi-sub">World avg: ~$1,498/kg</div>
+      <div class="kpi-change up">▲ 5.4× world avg</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Adjusted Unit Value</div>
+      <div class="kpi-val">$3,600/kg</div>
+      <div class="kpi-sub">Excl. HK hub distortion</div>
+      <div class="kpi-change up">▲ 2.4× world avg</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Share of India's Exports</div>
+      <div class="kpi-val">0.30%</div>
+      <div class="kpi-sub">of total India exports</div>
+      <div class="kpi-change" style="color:var(--amber)">▶ Niche product</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">World Exports (2025)</div>
+      <div class="kpi-val">$9.85B</div>
+      <div class="kpi-sub">+5.4% CAGR 2020–25</div>
+      <div class="kpi-change up">▲ +15.3% in 2025</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">India Quantity Share</div>
+      <div class="kpi-val red">2.6%</div>
+      <div class="kpi-sub">of world tonnage</div>
+      <div class="kpi-change down">▼ UV driven, not volume</div>
+    </div>
+  </div>
+
+  <!-- Historical trend -->
+  <div class="subsection"><h3>India Export Value Trend 2016–2025 <span class="data-tag verified">Trade Map</span></h3></div>
+  <div class="cols cols-2">
+    <div class="card">
+      <div class="card-title"><h3>India 711311 Exports (USD Million)</h3></div>
+      <div class="chart-container">
+        <div class="bar-chart" id="trend-chart">
+          <!-- Generated by JS -->
+        </div>
+      </div>
+      <div class="source-note"><span>Source:</span> ITC Trade Map, HS 711311, India as reporter. 2020 = Covid base year — treat with caution in growth calculations. Use 10-year (2016→2025) or 5-year (2020→2025) CAGR.</div>
+    </div>
+    <div class="card">
+      <div class="card-title"><h3>Trade Balance · HS 711311</h3><p>India's net export position has narrowed dramatically since 2017</p></div>
+      <div class="kpi-row" style="margin-bottom:12px">
+        <div class="kpi">
+          <div class="kpi-label">India Exports (2025)</div>
+          <div class="kpi-val green">$1,363M</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">India Imports (2025)</div>
+          <div class="kpi-val red">$936M</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Net Exports (2025)</div>
+          <div class="kpi-val amber">$427M</div>
+          <div class="kpi-sub">Was $4.3B in 2017</div>
+        </div>
+      </div>
+      <div class="warning-box">
+        India's 711311 imports surged <strong>17×</strong> (from ~$55M to $936M), 91.5% from Thailand. Thailand re-exports to India then India re-exports — net position has collapsed from $4.3B to $0.42B in 8 years.
+      </div>
+      <div id="balance-chart" class="bar-chart" style="height:120px;margin-top:10px"></div>
+      <div class="source-note"><span>Source:</span> ITC Trade Map, India as importer, HS 711311.</div>
+    </div>
+  </div>
+
+  <!-- Top Exporters -->
+  <div class="subsection"><h3>World Top Exporters · HS 711311 (2025) <span class="data-tag verified">Trade Map</span></h3></div>
+  <div class="card">
+    <div class="table-wrap">
+      <table id="exporters-table">
+        <thead>
+          <tr>
+            <th>#</th><th>Country</th><th>Export Value (USD M)</th><th>World Share %</th><th>Unit Value ($/kg)</th><th>CAGR 5-yr</th><th>Role</th>
+          </tr>
+        </thead>
+        <tbody id="exporters-body"><!-- JS filled --></tbody>
+      </table>
+    </div>
+    <div class="source-note"><span>Source:</span> ITC Trade Map HS 711311 "Exporters" report, 2025. <span class="data-tag verified">VERIFIED</span> <br>⚠ Thailand 2025 quantity anomaly: 1,347t vs 261t in 2024 — UV dropped to $384/kg. Use 2024 UV ($1,335/kg) for Thailand. Canada &amp; Australia report no quantity. UAE data stops at 2024.</div>
+  </div>
+
+  <!-- Concentration Risk -->
+  <div class="subsection"><h3>India's Destination Concentration Risk <span class="data-tag verified">Trade Map</span></h3></div>
+  <div class="cols cols-2">
+    <div class="card">
+      <div class="card-title"><h3>Destination HHI = 0.61 <span class="badge red">HIGH CONCENTRATION</span></h3><p>Hong Kong takes 56.6% of India's 711311 exports</p></div>
+      <div id="dest-chart" style="margin-top:10px"></div>
+      <div class="source-note"><span>Compare:</span> HHI for all India products = 0.25 (moderate). A score above 0.40 is considered highly concentrated.</div>
+    </div>
+    <div class="card">
+      <div class="card-title"><h3>India's Top Export Destinations (2025)</h3></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Market</th><th>Value ($M)</th><th>India Share</th><th>Role</th></tr></thead>
+          <tbody>
+            <tr class="highlight"><td>Hong Kong</td><td>$771M</td><td>56.6%</td><td><span class="badge amber">Re-export Hub</span></td></tr>
+            <tr><td>United States</td><td>$204M</td><td>15.0%</td><td><span class="badge green">End Market</span></td></tr>
+            <tr><td>United Kingdom</td><td>$233M</td><td>17.1%</td><td><span class="badge green">End Market</span></td></tr>
+            <tr><td>UAE</td><td>$89M</td><td>6.5%</td><td><span class="badge silver">Hub+End</span></td></tr>
+            <tr><td>Germany</td><td>$76M</td><td>5.6%</td><td><span class="badge green">End Market</span></td></tr>
+            <tr><td>Others</td><td>$—</td><td>—%</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="source-note"><span>Note:</span> HK at $9,009/kg overall; India→HK reported at ~$194k/kg (re-export distortion). Top 3 markets (HK, US, UK) account for 83% of exports.</div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ───────────────────────────────────────────────────────────────
+     PANEL 2 · PROVE THE EDGE
+     ─────────────────────────────────────────────────────────────── -->
+<section class="panel" id="panel-edge">
+
+  <div class="section-head">
+    <div>
+      <h2>Step 2 · Do We Have an Edge?</h2>
+      <p style="color:var(--ink3);font-size:13px;margin:4px 0 0">Revealed Comparative Advantage, unit value premium and global competitors.</p>
+    </div>
+  </div>
+
+  <!-- RCA Calculator -->
+  <div class="cols cols-2" style="margin-bottom:20px">
+    <div class="card gold-accent">
+      <div class="card-title">
+        <h3>Revealed Comparative Advantage (RCA) Calculator
+          <div class="tooltip-wrap"><span class="tooltip-icon">?</span><div class="tooltip-text">RCA = (India's share of world 711311 exports) ÷ (India's share of all world exports). RCA > 1 = comparative advantage; > 4 = strong. Source: Balassa (1965).</div></div>
+        </h3>
+      </div>
+
+      <div class="form-label">India's share of world 711311 exports (%) <span class="data-tag verified">Trade Map 2025</span></div>
+      <div class="input-row">
+        <input type="range" id="rca-prod" min="1" max="30" step="0.1" value="13.8" oninput="syncInput('rca-prod','rca-prod-n');renderAll()">
+        <input type="number" id="rca-prod-n" min="1" max="30" step="0.1" value="13.8" style="width:80px" onchange="syncRange('rca-prod','rca-prod-n');renderAll()">
+        <span style="font-size:13px;color:var(--ink3)">%</span>
+      </div>
+
+      <div class="form-label">India's share of all world merchandise exports (%) <span class="data-tag verified">WTO 2025</span></div>
+      <div class="input-row">
+        <input type="range" id="rca-world" min="0.5" max="5" step="0.01" value="1.86" oninput="syncInput('rca-world','rca-world-n');renderAll()">
+        <input type="number" id="rca-world-n" min="0.5" max="5" step="0.01" value="1.86" style="width:80px" onchange="syncRange('rca-world','rca-world-n');renderAll()">
+        <span style="font-size:13px;color:var(--ink3)">%</span>
+      </div>
+
+      <div class="rca-formula" style="margin-top:14px">
+        RCA = <span id="rca-prod-disp">13.8</span>% ÷ <span id="rca-world-disp">1.86</span>% = <span class="num" id="rca-result">7.4</span>
+        <span id="rca-band-badge" class="badge gold" style="margin-left:8px">Strong advantage</span>
+      </div>
+
+      <div class="rca-meter" style="margin-top:14px">
+        <div class="rca-seg" style="background:var(--redbg);color:var(--red);flex:1">0–1<br><small>None</small></div>
+        <div class="rca-seg" style="background:var(--amberbg);color:var(--amber);flex:1">1–2<br><small>Weak</small></div>
+        <div class="rca-seg" style="background:var(--goldbg);color:var(--gold);flex:2">2–4<br><small>Medium</small></div>
+        <div class="rca-seg" style="background:var(--greenbg);color:var(--green);flex:4">4+<br><small>Strong</small></div>
+      </div>
+      <div id="rca-pointer-row" style="margin-top:4px;font-size:12px;color:var(--ink3)">
+        → India's RCA of <strong id="rca-ptr-val" style="color:var(--gold2)">7.4</strong> falls in the <strong id="rca-ptr-zone" style="color:var(--green)">Strong advantage</strong> zone. Industry RCA has ranged from 6.3 to 21.5 over the decade.
+      </div>
+
+      <div class="source-note"><span>Important:</span> RCA reflects India's macro advantage in 711311. It does NOT guarantee individual firm competitiveness. A high RCA at 6-digit can mask different dynamics at product-form level (studded vs plain).</div>
+    </div>
+
+    <div class="card silver-accent">
+      <div class="card-title">
+        <h3>Unit Value Premium — India vs Rivals <span class="data-tag verified">Trade Map 2025</span></h3>
+        <p>India sells at a significant unit value premium — the "craftsmanship mark-up"</p>
+      </div>
+
+      <div id="uv-chart" style="margin-bottom:16px"></div>
+
+      <div class="form-label">India adjusted unit value ($/kg, excl. HK distortion) <span class="data-tag calculated">Calculated</span></div>
+      <div class="input-row">
+        <input type="range" id="uv-india" min="1000" max="12000" step="50" value="3600" oninput="syncInput('uv-india','uv-india-n');renderAll()">
+        <input type="number" id="uv-india-n" min="1000" max="12000" step="50" value="3600" onchange="syncRange('uv-india','uv-india-n');renderAll()">
+        <span style="font-size:13px;color:var(--ink3)">$/kg</span>
+      </div>
+
+      <div id="uv-premium-display" style="margin-top:10px;font-size:22px;font-weight:800;color:var(--gold2)">2.4× world avg</div>
+      <div style="font-size:13px;color:var(--ink3);margin-top:4px">India's unit value vs world average of ~$1,498/kg</div>
+
+      <div class="warning-box" style="margin-top:14px">
+        Raw India UV = $8,070/kg is distorted by Hong Kong re-export flows (~$194k/kg reported). The adjusted figure of ~$3,600/kg is the meaningful comparator. Thailand's 2025 UV ($384/kg) is anomalous — use 2024 value ($1,335/kg).
+      </div>
+    </div>
+  </div>
+
+  <!-- Competitor Analysis -->
+  <div class="subsection"><h3>Top 3 Rival Exporters — HS 711311 Commercial ESI <span class="data-tag calculated">711311 Destination Overlap</span></h3></div>
+  <div class="card" style="margin-bottom:20px">
+    <p style="font-size:13px;color:var(--ink3);margin-bottom:16px">Export Similarity Index (ESI) measures overlap in destination markets at 711311 level across the 10 major importing markets. Higher = more direct competition with India.</p>
+    <div class="cols cols-3">
+      <div class="card card2 gold-accent">
+        <div style="text-align:center;padding:10px 0">
+          <div style="font-size:36px;font-weight:800;color:var(--gold2)">55.9</div>
+          <div style="font-size:16px;font-weight:700;color:var(--silver2);margin:4px 0">Italy</div>
+          <div class="badge gold">ESI Rank #1</div>
+          <div style="margin-top:12px;font-size:12px;color:var(--ink3)">9.2% share of 5 contender markets. Italy is a production hub (exports 2.1× imports). Price: <strong style="color:var(--amber)">$1,636/kg</strong> — cheaper than India.</div>
+          <div style="margin-top:8px"><span class="badge silver">UV $1,636/kg</span></div>
+        </div>
+      </div>
+      <div class="card card2 silver-accent">
+        <div style="text-align:center;padding:10px 0">
+          <div style="font-size:36px;font-weight:800;color:var(--silver2)">52.9</div>
+          <div style="font-size:16px;font-weight:700;color:var(--silver2);margin:4px 0">China</div>
+          <div class="badge silver">ESI Rank #2</div>
+          <div style="margin-top:12px;font-size:12px;color:var(--ink3)">12.4% share of 5 contender markets. Volume-dominant, low price. Major threat in mass-market segments. Price: <strong style="color:var(--red)">$1,252/kg</strong>.</div>
+          <div style="margin-top:8px"><span class="badge red">UV $1,252/kg</span></div>
+        </div>
+      </div>
+      <div class="card card2 amber-accent">
+        <div style="text-align:center;padding:10px 0">
+          <div style="font-size:36px;font-weight:800;color:var(--amber)">47.6</div>
+          <div style="font-size:16px;font-weight:700;color:var(--silver2);margin:4px 0">Thailand</div>
+          <div class="badge amber">ESI Rank #3</div>
+          <div style="margin-top:12px;font-size:12px;color:var(--ink3)">31.0% share of 5 contender markets. World's #1 exporter at $2.51B. Also India's chosen primary market — <strong style="color:var(--amber)">sells inside its own imports</strong>.</div>
+          <div style="margin-top:8px"><span class="badge amber">UV $1,335/kg (2024)</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="warning-box" style="margin-top:16px">
+      India's chosen primary market (Thailand) is also its #3 rival by ESI. Thailand is the world's largest 711311 exporter — competition is on craftsmanship differentiation and niche/premium positioning, not price. India's UV is 2.7× Thailand's.
+    </div>
+    <div class="source-note"><span>Methodology:</span> Product-specific ESI from destination overlap in HS 711311 across 10 major importing markets, applying a ≥5% contender-market share filter. Source: <span>Trade Map 2025, Module 06_Rivals_ESI</span>. Whole-economy Class ESI (USA 73.2, Italy 63.1, Germany 61.0) is in supporting workbook.</div>
+  </div>
+
+  <!-- Silver price context -->
+  <div class="subsection"><h3>Silver Market Context &amp; Export Performance Drivers</h3></div>
+  <div class="cols cols-3">
+    <div class="card">
+      <h4>Silver Spot Price Trend</h4>
+      <div style="margin-top:10px">
+        <div style="font-size:28px;font-weight:800;color:var(--gold2)">~$30–32/oz</div>
+        <div style="font-size:12px;color:var(--ink3);margin-top:4px">As of late 2025 (illustrative benchmark)</div>
+        <div class="kpi-change up" style="margin-top:6px">▲ Silver prices support India's UV premium narrative</div>
+        <div style="font-size:12px;color:var(--ink3);margin-top:10px">At $30/oz ≈ $965/kg silver content. India's $3,600/kg UV represents ~3.7× silver content price — the craftsmanship mark-up.</div>
+      </div>
+      <div class="source-note"><span class="data-tag illustrative">ILLUSTRATIVE</span> Silver spot price for context only. Actual pricing reflects silver content + craftsmanship + GEM value.</div>
+    </div>
+    <div class="card">
+      <h4>India's Competitive Positioning</h4>
+      <div style="margin-top:10px;font-size:13px;color:var(--ink2)">
+        <div style="margin-bottom:8px">✦ <strong style="color:var(--gold2)">Volume play:</strong> Thailand ($1,335/kg), China ($1,252/kg), Italy ($1,636/kg) — compete on quantity</div>
+        <div style="margin-bottom:8px">✦ <strong style="color:var(--gold2)">Premium play:</strong> Germany ($5,131/kg), USA ($8,252/kg) — compete on craftsmanship</div>
+        <div style="margin-bottom:8px">✦ <strong style="color:var(--gold2)">India's position:</strong> $3,600/kg adjusted UV — premium over volume rivals but accessible vs top-end</div>
+        <div>✦ <strong style="color:var(--green)">Strategy:</strong> Niche/artisan premium positioning. Own the craftsmanship story, not the price war.</div>
+      </div>
+    </div>
+    <div class="card">
+      <h4>RCA Historical Trend (2016–2025)</h4>
+      <div id="rca-trend-svg" style="margin-top:10px"></div>
+      <div style="font-size:11px;color:var(--ink3);margin-top:8px"><span class="data-tag calculated">CALCULATED</span> RCA has declined from peak (21.5) but remains strongly above the 4.0 threshold.</div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ───────────────────────────────────────────────────────────────
+     PANEL 3 · PICK THE MARKET
+     ─────────────────────────────────────────────────────────────── -->
+<section class="panel" id="panel-markets">
+
+  <div class="section-head">
+    <div>
+      <h2>Step 3 · Score the Markets</h2>
+      <p style="color:var(--ink3);font-size:13px;margin:4px 0 0">5-criteria weighted scorecard across 5 shortlisted markets. Adjust weights to test robustness.</p>
+    </div>
+  </div>
+
+  <!-- Interactive World Map & Destination Deep-Dive -->
+  <div class="cols cols-2" style="margin-bottom:20px">
+    <div class="card gold-accent">
+      <div class="card-title">
+        <h3>Interactive Export Destination Map <span class="data-tag verified">5 Shortlisted Markets</span></h3>
+        <p>Click any destination marker to inspect demand, currency, logistics, tariffs &amp; rivals.</p>
+      </div>
+      <div id="world-map-wrap" style="background:var(--bg3);border:1px solid var(--border);border-radius:var(--radius-sm);padding:10px;position:relative">
+        <svg viewBox="0 0 800 380" style="width:100%;height:auto;display:block" id="world-map-svg">
+          <!-- Simplified stylized world continents -->
+          <g fill="#222222" stroke="#383838" stroke-width="1">
+            <!-- North America -->
+            <path d="M80,60 L210,50 L240,90 L215,155 L175,180 L145,175 L125,140 L95,115 Z"/>
+            <!-- South America -->
+            <path d="M185,195 L245,205 L265,255 L235,335 L205,345 L185,290 L175,235 Z"/>
+            <!-- Europe -->
+            <path d="M355,60 L435,50 L455,85 L430,120 L380,125 L355,105 Z"/>
+            <!-- Africa -->
+            <path d="M360,135 L445,135 L475,185 L455,275 L410,305 L375,260 L355,190 Z"/>
+            <!-- Asia -->
+            <path d="M445,55 L670,50 L705,105 L665,175 L595,195 L535,180 L485,155 L450,120 Z"/>
+            <!-- SE Asia / Indonesia -->
+            <path d="M585,195 L640,200 L655,225 L600,225 Z"/>
+            <!-- Australia -->
+            <path d="M625,255 L705,250 L720,305 L665,325 L620,295 Z"/>
+          </g>
+          <!-- Trade routes from India (545, 155) -->
+          <g stroke="rgba(201,168,76,0.28)" stroke-width="1.5" stroke-dasharray="4 4" fill="none">
+            <path d="M545,155 Q575,165 602,175"/> <!-- India -> Thailand -->
+            <path d="M545,155 Q590,150 632,155"/> <!-- India -> HK -->
+            <path d="M545,155 Q475,115 410,92"/>  <!-- India -> Germany -->
+            <path d="M545,155 Q460,105 378,86"/>  <!-- India -> UK -->
+            <path d="M545,155 Q350,80 165,120"/>  <!-- India -> USA -->
+          </g>
+          <!-- India Origin -->
+          <g transform="translate(545,155)">
+            <circle r="7" fill="#c9a84c" stroke="#0f0f0f" stroke-width="2"/>
+            <text y="18" text-anchor="middle" fill="#e8c96a" font-size="10" font-weight="700">🇮🇳 India (Origin)</text>
+          </g>
+          <!-- Destination markers (updated by JS) -->
+          <g id="map-markers"></g>
+        </svg>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px" id="dest-selector-btns"></div>
+    </div>
+
+    <div class="card silver-accent" id="dest-deep-dive">
+      <!-- Populated by JS -->
+    </div>
+  </div>
+
+  <!-- Import Demand & Competitor Comparison Charts -->
+  <div class="cols cols-2" style="margin-bottom:20px">
+    <div class="card">
+      <div class="card-title"><h3>Import Demand &amp; 5-Yr Growth (5 Contenders) <span class="data-tag verified">Trade Map 2025</span></h3></div>
+      <div id="demand-comp-chart"></div>
+    </div>
+    <div class="card">
+      <div class="card-title"><h3>Competitor Positioning: India vs Top Rivals <span class="data-tag calculated">UV &amp; ESI</span></h3></div>
+      <div id="competitor-comp-chart"></div>
+    </div>
+  </div>
+
+  <!-- Market Size vs Growth Pattern -->
+  <div class="card" style="margin-bottom:20px">
+    <div class="card-title"><h3>Market Size vs. 5-Year Growth Pattern <span class="data-tag verified">Trade Map 2025</span></h3><p>Import scale ($M) vs. 5-year growth (%) across the 5 shortlisted contenders.</p></div>
+    <div id="mkt-scatter-svg"></div>
+  </div>
+
+  <!-- Weight controls -->
+  <div class="cols cols-2" style="margin-bottom:20px">
+    <div class="card">
+      <div class="card-title"><h3>Scorecard Weights <span class="data-tag illustrative">ADJUSTABLE</span></h3><p>Drag sliders — scores update instantly. Weights auto-normalise to 100%.</p></div>
+      <div id="weight-controls"></div>
+      <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+        <button class="btn btn-outline" onclick="setPreset('base')">Class weights (Base)</button>
+        <button class="btn btn-outline" onclick="setPreset('growth')">Growth-seeker</button>
+        <button class="btn btn-outline" onclick="setPreset('risk')">Risk-averse</button>
+        <button class="btn btn-outline" onclick="setPreset('size')">Size-seeker</button>
+      </div>
+      <div class="source-note"><span>Locked weights (Class):</span> Size 25%, Growth 20%, Price 20%, Access 20%, Route risk 15%. All 4 robustness sets tested in Phase 6.</div>
+    </div>
+    <div class="card">
+      <div class="card-title"><h3 id="winner-title">Market Rankings</h3></div>
+      <div id="score-bars"></div>
+      <div style="font-size:12px;color:var(--ink3);margin-top:10px">Weights are normalised to sum to 100%. Scores on 1–5 scale per criterion.</div>
+    </div>
+  </div>
+
+  <!-- Scorecard table -->
+  <div class="card" style="margin-bottom:20px">
+    <div class="card-title"><h3>Full Scorecard Evidence Table <span class="data-tag verified">Trade Map + MacMap + Route research</span></h3></div>
+    <div class="table-wrap">
+      <table id="scorecard-table">
+        <thead>
+          <tr>
+            <th>Market</th>
+            <th>Import Value<br><small>2025 $M</small></th>
+            <th>5-yr Growth<br><small>2020→25</small></th>
+            <th>Unit Value<br><small>$/kg</small></th>
+            <th>Tariff<br><small>India MFN</small></th>
+            <th>NTMs</th>
+            <th>Route Risk<br><small>1–5</small></th>
+            <th>Score<br><small id="weight-sum-display">(Base weights)</small></th>
+          </tr>
+        </thead>
+        <tbody id="scorecard-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Separate Bilateral RCA Strategic Comparison -->
+  <div class="card gold-accent" style="margin-top:16px;margin-bottom:16px">
+    <div class="card-title">
+      <h3>Bilateral RCA Strategic Validation (2025) <span class="data-tag calculated">SEPARATE CHECK · NOT IN WEIGHTED SCORE</span></h3>
+      <p>Formula: BRCA<sub>India,X</sub> = (India HS 711311 Exports to X / India Total Exports to X) ÷ (World HS 711311 Exports to X / World Total Exports to X). Global RCA = 7.44 (preserved separately).</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Market</th>
+            <th>Original Rank (5-Criteria)</th>
+            <th>Bilateral RCA (2025)</th>
+            <th>RCA &gt; 1?</th>
+            <th>Strategic Interpretation</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="highlight">
+            <td>🇹🇭 Thailand ★</td>
+            <td>#1 (3.75)</td>
+            <td><strong>5.23</strong></td>
+            <td><span class="badge green">Yes (&gt;4 Strong)</span></td>
+            <td>Validates #1 ranking: India holds strong bilateral specialization in Thailand despite regional hub competition.</td>
+          </tr>
+          <tr>
+            <td>🇩🇪 Germany (Plan B)</td>
+            <td>#2 (3.40)</td>
+            <td><strong>4.34</strong></td>
+            <td><span class="badge green">Yes (&gt;4 Strong)</span></td>
+            <td>Supports Plan B: solid bilateral advantage in an end-consumer, high-unit-value ($2,189/kg) EU market.</td>
+          </tr>
+          <tr>
+            <td>🇭🇰 Hong Kong</td>
+            <td>#3 (3.25)</td>
+            <td><strong>105.77*</strong></td>
+            <td><span class="badge gold">Yes (Hub Distorted)</span></td>
+            <td>*Extreme value reflects entrepôt re-export concentration (56.6% of India's exports), not end-consumer demand.</td>
+          </tr>
+          <tr>
+            <td>🇺🇸 United States</td>
+            <td>#4 (3.10)</td>
+            <td><strong>6.07</strong></td>
+            <td><span class="badge green">Yes (&gt;4 Strong)</span></td>
+            <td>Strong underlying comparative advantage, but offset in selection by 15–23.5% effective tariff (incl. Sec. 301).</td>
+          </tr>
+          <tr>
+            <td>🇬🇧 United Kingdom</td>
+            <td>#5 (2.60)</td>
+            <td><strong>11.22</strong></td>
+            <td><span class="badge green">Yes (&gt;10 Very Strong)</span></td>
+            <td>Very strong bilateral specialization driven by diaspora &amp; heritage demand, though 5-yr growth (+6.9%) is slower.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="margin-top:10px;font-size:12.5px;color:var(--ink2)">
+      <strong>Strategic Takeaway:</strong> All 5 shortlisted markets record <strong>BRCA &gt; 1</strong>, confirming India's bilateral export competitiveness across every contender. Bilateral RCA <strong>supports</strong> the original Thailand (#1) and Germany (Plan B) recommendation without altering the 5-criterion weighted scorecard.
+    </div>
+  </div>
+
+  <!-- Robustness summary -->
+  <div class="subsection"><h3>Robustness Check — Does Thailand still win? <span class="data-tag calculated">4 weight sets tested</span></h3></div>
+  <div class="kpi-row" id="robustness-kpis" style="margin-bottom:16px"></div>
+  <div class="card green-accent" id="recommendation-box"></div>
+
+  <!-- 5th slot rationale -->
+  <div class="subsection"><h3>Why UK over Italy for the 5th Slot? <span class="data-tag calculated">05_Fifth_Slot analysis</span></h3></div>
+  <div class="cols cols-2">
+    <div class="card">
+      <div class="card-title"><h3>UK <span class="badge green">Chosen</span></h3></div>
+      <div style="font-size:13px;color:var(--ink2)">
+        <div style="margin-bottom:6px">✦ India share <strong style="color:var(--green)">17.1%</strong> (Rank #2/#3 since 2018) — proven traction</div>
+        <div style="margin-bottom:6px">✦ 10-yr drop is a one-off: Germany exited UK as source ($331M → $6M). Ex-Germany UK grew +12.7%/yr</div>
+        <div style="margin-bottom:6px">✦ Price fit: India sells at 2.1× UK UV ($3,019 vs $1,440/kg)</div>
+        <div>✦ UK is a pure end-consumer market (net importer); EU diversification (Germany already shortlisted)</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title"><h3>Italy <span class="badge red">Not chosen</span></h3></div>
+      <div style="font-size:13px;color:var(--ink2)">
+        <div style="margin-bottom:6px">✗ India share only <strong style="color:var(--red)">2.5%</strong> — no proven traction</div>
+        <div style="margin-bottom:6px">✗ 2020–25 "growth" is Covid base effect (-1.7%/yr since 2021 when adjusted)</div>
+        <div style="margin-bottom:6px">✗ Price mismatch: India $1,346/kg vs Italy UV $1,741/kg — India undersells</div>
+        <div>✗ Italy is a net exporter/production hub — exports 2.1× imports. Competing in Italy's home turf.</div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ───────────────────────────────────────────────────────────────
+     PANEL 4 · HOW MUCH
+     ─────────────────────────────────────────────────────────────── -->
+<section class="panel" id="panel-volume">
+
+  <div class="section-head">
+    <div>
+      <h2>Step 4 · How Much Can We Sell?</h2>
+      <p style="color:var(--ink3);font-size:13px;margin:4px 0 0">Bottom-up capacity plan cross-checked against top-down market sizing.</p>
+    </div>
+  </div>
+
+  <div class="cols cols-2" style="margin-bottom:20px">
+    <!-- Bottom-up -->
+    <div class="card gold-accent">
+      <div class="card-title"><h3>Bottom-up: What can we ship? <span class="data-tag illustrative">EDITABLE ASSUMPTIONS</span></h3></div>
+
+      <div class="form-label">Export volume per month (kg)</div>
+      <div class="input-row">
+        <input type="range" id="vol-kg-mo" min="10" max="2000" step="10" value="300" oninput="syncInput('vol-kg-mo','vol-kg-mo-n');renderAll()">
+        <input type="number" id="vol-kg-mo-n" min="10" max="2000" step="10" value="300" onchange="syncRange('vol-kg-mo','vol-kg-mo-n');renderAll()">
+        <span style="font-size:13px;color:var(--ink3)">kg</span>
+      </div>
+
+      <div class="form-label">Export months per year</div>
+      <div class="input-row">
+        <input type="range" id="vol-months" min="1" max="12" step="1" value="10" oninput="syncInput('vol-months','vol-months-n');renderAll()">
+        <input type="number" id="vol-months-n" min="1" max="12" step="1" value="10" onchange="syncRange('vol-months','vol-months-n');renderAll()">
+        <span style="font-size:13px;color:var(--ink3)">months</span>
+      </div>
+
+      <div class="form-label">Export price (USD/kg)</div>
+      <div class="input-row">
+        <input type="range" id="vol-price" min="1000" max="8000" step="50" value="3600" oninput="syncInput('vol-price','vol-price-n');renderAll()">
+        <input type="number" id="vol-price-n" min="1000" max="8000" step="50" value="3600" onchange="syncRange('vol-price','vol-price-n');renderAll()">
+        <span style="font-size:13px;color:var(--ink3)">$/kg</span>
+      </div>
+
+      <div id="vol-summary" style="margin-top:16px;padding:14px;background:var(--bg3);border-radius:var(--radius-sm);font-size:14px;color:var(--ink2)"></div>
+    </div>
+
+    <!-- Top-down -->
+    <div class="card silver-accent">
+      <div class="card-title"><h3>Top-down: Is that realistic? <span class="data-tag calculated">Market share check</span></h3></div>
+      <div style="font-size:13px;color:var(--ink2);margin-bottom:12px">
+        Thailand total 711311 imports: <strong style="color:var(--gold2)">$517M</strong> (2025)<br>
+        India's current share: <strong style="color:var(--gold2)">9.0%</strong> = ~$46.5M from India<br>
+        Target: a realistic share of this market
+      </div>
+
+      <div class="form-label">Target market share in Thailand (%)</div>
+      <div class="input-row">
+        <input type="range" id="td-share" min="0.1" max="20" step="0.1" value="3" oninput="syncInput('td-share','td-share-n');renderAll()">
+        <input type="number" id="td-share-n" min="0.1" max="20" step="0.1" value="3" style="width:80px" onchange="syncRange('td-share','td-share-n');renderAll()">
+        <span style="font-size:13px;color:var(--ink3)">%</span>
+      </div>
+
+      <div id="td-summary" style="margin-top:16px;padding:14px;background:var(--bg3);border-radius:var(--radius-sm);font-size:13px;color:var(--ink2)"></div>
+
+      <div style="margin-top:12px;background:var(--border);border-radius:4px;height:16px;overflow:hidden">
+        <div id="td-meter" style="height:100%;background:var(--green);border-radius:4px;transition:width .4s ease"></div>
+      </div>
+      <div style="font-size:11px;color:var(--ink3);margin-top:4px">Under 2%: aim higher · 2–10%: ambitious but believable · Over 15%: cut the plan</div>
+    </div>
+  </div>
+
+  <!-- Phase 3: Production Capacity & Category Mix -->
+  <div class="subsection"><h3>Production Capacity &amp; Category Pricing <span class="data-tag illustrative">EDITABLE</span></h3></div>
+  <div class="cols cols-2" style="margin-bottom:20px">
+    <div class="card">
+      <div class="card-title"><h3>Capacity &amp; Operational Constraints</h3><p>Calculate available exportable inventory from workshop capacity.</p></div>
+      <div class="form-label">Daily production capacity (kg/day)</div>
+      <div class="input-row">
+        <input type="range" id="cap-daily" min="2" max="100" step="1" value="15" oninput="syncInput('cap-daily','cap-daily-n');renderVolume()">
+        <input type="number" id="cap-daily-n" min="2" max="100" step="1" value="15" onchange="syncRange('cap-daily','cap-daily-n');renderVolume()">
+        <span style="font-size:12px;color:var(--ink3)">kg/day</span>
+      </div>
+      <div class="form-label">Capacity utilization (%)</div>
+      <div class="input-row">
+        <input type="range" id="cap-util" min="30" max="100" step="5" value="80" oninput="syncInput('cap-util','cap-util-n');renderVolume()">
+        <input type="number" id="cap-util-n" min="30" max="100" step="5" value="80" onchange="syncRange('cap-util','cap-util-n');renderVolume()">
+        <span style="font-size:12px;color:var(--ink3)">%</span>
+      </div>
+      <div class="form-label">Average order quantity (kg/shipment)</div>
+      <div class="input-row">
+        <input type="range" id="ord-size" min="5" max="200" step="5" value="50" oninput="syncInput('ord-size','ord-size-n');renderVolume()">
+        <input type="number" id="ord-size-n" min="5" max="200" step="5" value="50" onchange="syncRange('ord-size','ord-size-n');renderVolume()">
+        <span style="font-size:12px;color:var(--ink3)">kg</span>
+      </div>
+      <div id="cap-summary" style="margin-top:12px;padding:12px;background:var(--bg3);border-radius:var(--radius-sm);font-size:13px;color:var(--ink2)"></div>
+    </div>
+
+    <div class="card">
+      <div class="card-title"><h3>Category-Wise Mix &amp; Pricing</h3><p>Adjust category shares &amp; $/kg prices to see weighted revenue.</p></div>
+      <div id="cat-pricing-inputs"></div>
+      <div id="cat-rev-breakdown" style="margin-top:14px"></div>
+    </div>
+  </div>
+
+  <!-- Phase 3: Monthly Projections & Market Comparison -->
+  <div class="subsection"><h3>Monthly Forecast &amp; Market-Wise Revenue <span class="data-tag calculated">DYNAMIC</span></h3></div>
+  <div class="cols cols-2" style="margin-bottom:20px">
+    <div class="card">
+      <div class="card-title"><h3>12-Month Seasonal Revenue Projection (USD)</h3><p>Accounts for active export months &amp; festive/Q4 peak demand.</p></div>
+      <div class="chart-container" style="height:200px">
+        <div class="bar-chart" id="monthly-forecast-chart"></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title"><h3>Market-Wise Revenue &amp; Share Comparison</h3><p>If your planned volume were shipped to each shortlisted market:</p></div>
+      <div id="market-rev-comp"></div>
+    </div>
+  </div>
+
+  <!-- Phase 3: 3-Scenario Forecast -->
+  <div class="subsection"><h3>Demand Scenario Comparison <span class="data-tag calculated">Conservative · Realistic · Optimistic</span></h3></div>
+  <div class="card" style="margin-bottom:20px">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Scenario</th>
+            <th>Volume (kg/yr)</th>
+            <th>Avg Price ($/kg)</th>
+            <th>Monthly Rev (USD)</th>
+            <th>Quarterly Rev (USD)</th>
+            <th>Annual Rev (USD)</th>
+            <th>Annual Rev (INR)</th>
+          </tr>
+        </thead>
+        <tbody id="forecast-scenarios-body"></tbody>
+      </table>
+    </div>
+    <div class="source-note"><span>Methodology:</span> Conservative = 75% volume, −10% price; Realistic = 100% plan; Optimistic = 125% volume, +10% price. Outputs feed directly into Step 5 (Money &amp; Risk).</div>
+  </div>
+
+</section>
+
+<!-- ───────────────────────────────────────────────────────────────
+     PANEL 5 · MONEY & RISK
+     ─────────────────────────────────────────────────────────────── -->
+<section class="panel" id="panel-money">
+
+  <div class="section-head">
+    <div>
+      <h2>Step 5 · Money &amp; Risk</h2>
+      <p style="color:var(--ink3);font-size:13px;margin:4px 0 0">Cost build-up, FOB/CIF landed pricing, profitability, break-even, and interactive risk simulation.</p>
+    </div>
+  </div>
+
+  <!-- Phase 4: Scenario, Ramp-up & Working Capital Controls -->
+  <div class="card gold-accent" style="margin-bottom:16px">
+    <div class="card-title">
+      <h3>Scenario &amp; Ramp-Up Controls <span class="data-tag illustrative">ANALYST ASSUMPTIONS · EDITABLE</span></h3>
+      <p>Target: 3,000 kg/yr at steady state. Default Base Case models a realistic Year-1 gradual sales ramp-up (72% = 2,160 kg/yr).</p>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px">
+      <button class="btn btn-gold" onclick="applyFinScenario('base')">Year-1 Ramp-Up (Base 72%)</button>
+      <button class="btn btn-outline" onclick="applyFinScenario('target')">Full Target (3,000 kg/yr)</button>
+      <button class="btn btn-outline" onclick="applyFinScenario('downside')">Downside (-15% Price, +15% Silver)</button>
+      <button class="btn btn-outline" onclick="applyFinScenario('upside')">Upside (+10% Price, 90% Ramp)</button>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px">
+      <div>
+        <div class="form-label">Year-1 Sales Ramp-Up (%)</div>
+        <input type="number" id="ramp-pct" min="10" max="120" step="2" value="72" style="width:100%" onchange="S.rampFactor=(+this.value||72)/100;renderMoney()">
+      </div>
+      <div>
+        <div class="form-label">Inventory Holding (days)</div>
+        <input type="number" id="inv-days" min="0" max="120" step="5" value="25" style="width:100%" onchange="S.invDays=+this.value||0;renderMoney()">
+      </div>
+      <div>
+        <div class="form-label">Buyer Credit / AR (days)</div>
+        <input type="number" id="ar-days" min="0" max="120" step="5" value="45" style="width:100%" onchange="S.arDays=+this.value||0;renderMoney()">
+      </div>
+      <div>
+        <div class="form-label">Supplier Payable / AP (days)</div>
+        <input type="number" id="ap-days" min="0" max="90" step="5" value="15" style="width:100%" onchange="S.apDays=+this.value||0;renderMoney()">
+      </div>
+    </div>
+    <div id="fin-warnings" style="margin-top:10px"></div>
+  </div>
+
+  <!-- Phase 4: Live Profitability KPIs -->
+  <div class="kpi-row" id="fin-kpis" style="margin-bottom:20px"></div>
+
+  <div class="cols cols-2" style="margin-bottom:20px">
+    <!-- Cost build-up -->
+    <div class="card">
+      <div class="card-title"><h3>Export Cost Structure (₹/kg) <span class="data-tag illustrative">EDITABLE</span></h3></div>
+      <div id="cost-inputs"></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px">
+        <div>
+          <div class="form-label">USD/INR exchange rate</div>
+          <input type="number" id="fx-rate" min="70" max="100" step="0.1" value="84" style="width:100%" onchange="renderAll()">
+        </div>
+        <div>
+          <div class="form-label">Domestic price (₹/kg)</div>
+          <input type="number" id="dom-price" min="50000" max="500000" step="5000" value="240000" style="width:100%" onchange="renderMoney()">
+        </div>
+      </div>
+      <div class="form-label">Fixed costs per year (₹ lakh)</div>
+      <div class="input-row">
+        <input type="range" id="fixed-cost" min="1" max="100" step="1" value="20" oninput="syncInput('fixed-cost','fixed-cost-n');renderAll()">
+        <input type="number" id="fixed-cost-n" min="1" max="100" step="1" value="20" style="width:80px" onchange="syncRange('fixed-cost','fixed-cost-n');renderAll()">
+        <span style="font-size:13px;color:var(--ink3)">₹ lakh/yr</span>
+      </div>
+    </div>
+
+    <!-- Margin & break-even -->
+    <div class="card green-accent">
+      <div class="card-title"><h3>Margin &amp; Break-even <span class="data-tag calculated">CALCULATED</span></h3></div>
+      <div id="margin-display" style="font-size:14px;color:var(--ink2);line-height:2"></div>
+      <div id="margin-big" style="font-size:36px;font-weight:800;color:var(--green);margin:8px 0"></div>
+      <div id="be-display" style="font-size:14px;color:var(--ink2)"></div>
+      <hr class="section-divider" style="margin:16px 0">
+      <div class="card-title"><h3>Quick Stress Test <span class="data-tag illustrative">2 pessimistic scenarios</span></h3></div>
+      <div class="table-wrap">
+        <table id="stress-table">
+          <thead><tr><th></th><th>Base</th><th>Freight Shock</th><th>Rejection Loss</th></tr></thead>
+          <tbody id="stress-body"></tbody>
+        </table>
+      </div>
+      <div style="font-size:12px;color:var(--ink3);margin-top:8px">
+        Freight shock: 20% fewer kg move, +₹500/kg extra cost.<br>
+        Rejection loss: one air shipment rejected (30% fewer kg paid), +₹300/kg testing cost.
+      </div>
+    </div>
+  </div>
+
+  <!-- Phase 4: Cost Breakdown & FOB/CIF/Landed Cost -->
+  <div class="subsection"><h3>Cost Breakdown &amp; Landed Pricing (FOB · CIF · Destination) <span class="data-tag calculated">PER GRAM / PIECE / KG / SHIPMENT</span></h3></div>
+  <div class="cols cols-2" style="margin-bottom:20px">
+    <div class="card">
+      <div class="card-title"><h3>Cost Component Share (₹/kg)</h3></div>
+      <div id="cost-breakdown-chart"></div>
+      <hr class="section-divider" style="margin:14px 0">
+      <div class="card-title"><h3>Break-Even Crossover Curve</h3></div>
+      <div id="breakeven-svg"></div>
+    </div>
+    <div class="card silver-accent" id="landed-cost-box"></div>
+  </div>
+
+  <!-- Phase 4: Product-Wise & Market-Wise Profitability -->
+  <div class="subsection"><h3>Product-Wise &amp; Market-Wise Profitability <span class="data-tag calculated">CONNECTED TO PHASE 2 &amp; 3</span></h3></div>
+  <div class="cols cols-2" style="margin-bottom:20px">
+    <div class="card">
+      <div class="card-title"><h3>Category Profitability</h3></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Category</th><th>Volume</th><th>Price ($/kg)</th><th>Revenue</th><th>Est. Profit</th></tr></thead>
+          <tbody id="cat-profit-body"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title"><h3>Market-Wise Profitability (incl. MFN Tariff)</h3></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Market</th><th>MFN Tariff</th><th>Net Margin/kg</th><th>Annual Profit</th></tr></thead>
+          <tbody id="mkt-profit-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Phase 4: Interactive Risk Simulator -->
+  <div class="subsection"><h3>Interactive Risk Simulator (Best · Base · Worst Case) <span class="data-tag illustrative">ADJUSTABLE SHOCKS</span></h3></div>
+  <div class="cols cols-2" style="margin-bottom:20px">
+    <div class="card">
+      <div class="card-title"><h3>Risk &amp; Sensitivity Assumptions</h3><p>Adjust worst-case shocks to test financial resilience.</p></div>
+      <div class="form-label">Silver / Raw Material Cost Shock (%)</div>
+      <div class="input-row">
+        <input type="range" id="risk-silver" min="0" max="40" step="2" value="15" oninput="syncInput('risk-silver','risk-silver-n');renderMoney()">
+        <input type="number" id="risk-silver-n" min="0" max="40" step="2" value="15" onchange="syncRange('risk-silver','risk-silver-n');renderMoney()">
+        <span style="font-size:12px;color:var(--ink3)">%</span>
+      </div>
+      <div class="form-label">Freight &amp; Insurance Surge (%)</div>
+      <div class="input-row">
+        <input type="range" id="risk-freight" min="0" max="100" step="5" value="30" oninput="syncInput('risk-freight','risk-freight-n');renderMoney()">
+        <input type="number" id="risk-freight-n" min="0" max="100" step="5" value="30" onchange="syncRange('risk-freight','risk-freight-n');renderMoney()">
+        <span style="font-size:12px;color:var(--ink3)">%</span>
+      </div>
+      <div class="form-label">Demand / Volume Drop (%)</div>
+      <div class="input-row">
+        <input type="range" id="risk-demand" min="0" max="50" step="5" value="25" oninput="syncInput('risk-demand','risk-demand-n');renderMoney()">
+        <input type="number" id="risk-demand-n" min="0" max="50" step="5" value="25" onchange="syncRange('risk-demand','risk-demand-n');renderMoney()">
+        <span style="font-size:12px;color:var(--ink3)">%</span>
+      </div>
+      <div class="form-label">FX Fluctuation (± ₹ per USD)</div>
+      <div class="input-row">
+        <input type="range" id="risk-fx" min="0" max="10" step="0.5" value="3" oninput="syncInput('risk-fx','risk-fx-n');renderMoney()">
+        <input type="number" id="risk-fx-n" min="0" max="10" step="0.5" value="3" onchange="syncRange('risk-fx','risk-fx-n');renderMoney()">
+        <span style="font-size:12px;color:var(--ink3)">₹/$</span>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title"><h3>3-Scenario Financial Simulation</h3></div>
+      <div class="table-wrap" style="margin-bottom:14px">
+        <table>
+          <thead><tr><th>Metric</th><th>Best Case</th><th>Base Case</th><th>Worst Case</th></tr></thead>
+          <tbody id="risk-sim-body"></tbody>
+        </table>
+      </div>
+      <div id="risk-sim-chart"></div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ───────────────────────────────────────────────────────────────
+     PANEL 6 · CAN WE GET IN?
+     ─────────────────────────────────────────────────────────────── -->
+<section class="panel" id="panel-access">
+
+  <div class="section-head">
+    <div>
+      <h2>Step 6 · Can We Get In?</h2>
+      <p style="color:var(--ink3);font-size:13px;margin:4px 0 0">Indian export regulations, destination tariffs, NTMs, hallmarking, logistics, and live readiness evaluation.</p>
+    </div>
+  </div>
+
+  <!-- Phase 5: Indian Export Regulatory Requirements -->
+  <div class="subsection"><h3>Indian Export Regulatory &amp; Quality Requirements <span class="data-tag verified">DGFT · CBIC · BIS · GJEPC</span></h3></div>
+  <div class="cols cols-3" style="margin-bottom:20px">
+    <div class="card">
+      <h4>1. DGFT &amp; Customs (Origin)</h4>
+      <div style="font-size:12.5px;color:var(--ink2);margin-top:8px;line-height:1.6">
+        <div>✦ <strong>IEC:</strong> Mandatory Importer-Exporter Code (DGFT).</div>
+        <div>✦ <strong>ITC-HS Policy:</strong> HS <code>711311</code> is <em>Free</em> for export.</div>
+        <div>✦ <strong>Customs:</strong> ICEGATE Shipping Bill + Export General Manifest (EGM) via air cargo.</div>
+        <div>✦ <strong>RCMC:</strong> GJEPC (Gem &amp; Jewellery Export Promotion Council) membership.</div>
+      </div>
+    </div>
+    <div class="card">
+      <h4>2. GST &amp; Export Tax</h4>
+      <div style="font-size:12.5px;color:var(--ink2);margin-top:8px;line-height:1.6">
+        <div>✦ <strong>Zero-Rated Supply:</strong> Exports are zero-rated under GST.</div>
+        <div>✦ <strong>LUT Route:</strong> Export without paying IGST by filing Letter of Undertaking (Form GST RFD-11).</div>
+        <div>✦ <strong>Duty Drawback / RoDTEP:</strong> Check current CBIC schedule for silver jewellery rates.</div>
+      </div>
+    </div>
+    <div class="card">
+      <h4>3. Quality &amp; BIS Hallmarking</h4>
+      <div style="font-size:12.5px;color:var(--ink2);margin-top:8px;line-height:1.6">
+        <div>✦ <strong>Fineness:</strong> 925 Sterling (92.5% Ag) is the international benchmark.</div>
+        <div>✦ <strong>BIS Hallmark:</strong> Purity mark + Assaying Centre mark + Jeweller ID.</div>
+        <div>✦ <strong>Packaging:</strong> Tamper-evident, insured air-courier vault pouches with HS &amp; origin labels.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="subsection"><h3>Destination-Specific Import Regulations &amp; Readiness <span class="data-tag verified">MacMap 2021–2026</span></h3></div>
+  <!-- Market selector -->
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px" id="access-mkt-btns"></div>
+
+  <div class="cols cols-2" style="margin-bottom:20px">
+    <div class="card" id="access-detail-box"></div>
+    <div class="card">
+      <div class="card-title"><h3>Export Documentation &amp; Readiness Checklist <span class="data-tag illustrative">TICK COMPLETED ITEMS</span></h3></div>
+      <div id="readiness-chk"></div>
+      <div style="margin-top:14px">
+        <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--ink2);margin-bottom:6px">
+          <span>Readiness: <strong id="ready-txt">0%</strong></span>
+          <span id="ready-status-badge" class="badge red">Not Ready</span>
+        </div>
+        <div style="background:var(--border);border-radius:4px;height:16px;overflow:hidden">
+          <div id="ready-bar" style="height:100%;background:var(--green);border-radius:4px;transition:width .3s ease;width:0%"></div>
+        </div>
+      </div>
+      <div id="readiness-evaluation" style="margin-top:14px;padding:12px;background:var(--bg3);border-radius:var(--radius-sm);font-size:12.5px;color:var(--ink2)"></div>
+    </div>
+  </div>
+
+  <!-- Route & logistics -->
+  <div class="subsection"><h3>Logistics Routes &amp; Disruptions <span class="data-tag verified">Route research</span></h3></div>
+  <div class="card" style="margin-bottom:20px">
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Market</th><th>Mode</th><th>Transit Days</th><th>Gateway</th><th>Route Risk Score</th><th>Key Disruption</th></tr></thead>
+        <tbody>
+          <tr class="highlight"><td>🇹🇭 Thailand</td><td>Air / Courier</td><td>1–2 days</td><td>BKK / Suvarnabhumi</td><td><span class="badge red">4 / 5</span></td><td>Destination concentration: 56.6% HK dependency</td></tr>
+          <tr><td>🇩🇪 Germany</td><td>Air / Courier</td><td>2–4 days</td><td>FRA / Frankfurt</td><td><span class="badge amber">4 / 5</span></td><td>8 NTMs, substance restrictions (REACH)</td></tr>
+          <tr><td>🇺🇸 USA</td><td>Air / Courier</td><td>2–4 days</td><td>JFK / LAX</td><td><span class="badge green">3 / 5</span></td><td>Section 301 10% duty, PPQ203 paperwork risk</td></tr>
+          <tr><td>🇬🇧 United Kingdom</td><td>Air / Courier</td><td>1–3 days</td><td>LHR / Heathrow</td><td><span class="badge green">3 / 5</span></td><td>NTM "No data" (2026 vintage); post-Brexit customs</td></tr>
+          <tr><td>🇭🇰 Hong Kong</td><td>Air / Courier</td><td>1–2 days</td><td>HKG</td><td><span class="badge green">3 / 5</span></td><td>Re-export hub — final destination opacity; 56.6% dependency risk</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="margin-top:12px;font-size:12px;color:var(--ink3)"><strong>All 5 markets:</strong> Air/courier only. Sea freight is unviable for silver jewellery (insurance, customs complexity, speed requirement). Route risk scored on 4 equal factors: gateway diversity, max transit, lane disruptions, India's export concentration.</div>
+  </div>
+
+  <!-- Rival tariff comparison into Thailand -->
+  <div class="subsection"><h3>Rival Tariff Comparison — Into Thailand (Primary Market) <span class="data-tag verified">MacMap</span></h3></div>
+  <div class="card">
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Supplier</th><th>MFN Tariff</th><th>Preferential</th><th>Trade Remedy</th><th>NTMs</th><th>Verdict</th></tr></thead>
+        <tbody>
+          <tr class="top-row"><td>🇮🇳 India</td><td>0%</td><td>None</td><td>None</td><td>3</td><td><span class="badge green">Level playing field</span></td></tr>
+          <tr><td>🇨🇳 China</td><td>0%</td><td>None</td><td>None</td><td>3</td><td><span class="badge silver">Equal access</span></td></tr>
+          <tr><td>🇭🇰 Hong Kong</td><td>0%</td><td>None</td><td>None</td><td>3</td><td><span class="badge silver">Equal access</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div style="font-size:13px;color:var(--ink2);margin-top:12px;padding:12px;background:var(--greenbg);border-radius:var(--radius-sm);border:1px solid rgba(76,175,125,0.2)">
+      ✦ <strong style="color:var(--green)">Zero tariff disadvantage</strong> for India vs top Thailand suppliers. Competition in Thailand is on <strong>price, craftsmanship, design, relationships and service</strong> — not tariff structure. This validates the market choice from an access standpoint.
+    </div>
+    <div class="source-note"><span>Source:</span> MacMap 2021 (Thailand vintage — note: older data). India HS lines: 71131110 (parts) and 71131190 (other). China 71131190 unverified (duplicate PDF flagged in data audit — assumed 0%).</div>
+  </div>
+
+</section>
+
+<!-- ───────────────────────────────────────────────────────────────
+     PANEL 7 · EXECUTIVE DASHBOARD (PHASE 6)
+     ─────────────────────────────────────────────────────────────── -->
+<section class="panel" id="panel-executive">
+
+  <div class="section-head">
+    <div>
+      <h2>Executive Intelligence &amp; Decision Dashboard</h2>
+      <p style="color:var(--ink3);font-size:13px;margin:4px 0 0">Consolidated live view across all 6 modules: Product, Market, Volume, Financials, Compliance &amp; Risk.</p>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn btn-gold" onclick="downloadExecutiveReport()">⬇ Executive Report</button>
+      <button class="btn btn-outline" onclick="downloadCSV('financials')">⬇ Costing &amp; P&amp;L (CSV)</button>
+      <button class="btn btn-outline" onclick="downloadCSV('markets')">⬇ Market Scorecard (CSV)</button>
+      <button class="btn btn-outline" onclick="downloadCSV('compliance')">⬇ Compliance Checklist (CSV)</button>
+    </div>
+  </div>
+
+  <!-- Executive KPIs -->
+  <div class="kpi-row" id="exec-kpis" style="margin-bottom:20px"></div>
+
+  <!-- Feasibility Score + Weakness & Strategic Recommendations -->
+  <div class="cols cols-2" style="margin-bottom:20px">
+    <div class="card gold-accent" id="exec-feasibility-card"></div>
+    <div class="card silver-accent" id="exec-weakness-card"></div>
+  </div>
+
+  <!-- Live Profit Bridge -->
+  <div class="card" style="margin-bottom:20px">
+    <div class="card-title"><h3>Live Revenue-to-Profit Bridge (₹ Lakh) <span class="data-tag calculated">DYNAMIC</span></h3><p>Tracks how annual revenue flows through variable &amp; fixed costs to net operating profit.</p></div>
+    <div id="exec-waterfall-svg"></div>
+  </div>
+
+  <!-- Cross-Module Summary Table -->
+  <div class="subsection"><h3>Cross-Module Decision Summary <span class="data-tag calculated">LIVE INTERCONNECTED</span></h3></div>
+  <div class="card" style="margin-bottom:20px">
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Module</th>
+            <th>Key Metric / Output</th>
+            <th>Current Value</th>
+            <th>Status / Verdict</th>
+          </tr>
+        </thead>
+        <tbody id="exec-summary-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+  <div class="wrap">
+    <strong style="color:var(--gold)">Silver Jewellery Export Intelligence Platform</strong> · Built for Trade Analytics, Session 8 assignment.
+    Sources: ITC Trade Map (HS 711311, 2025); MacMap (2021–2026 vintage by market); WTO merchandise trade statistics.
+    <span class="data-tag verified">VERIFIED</span> = from raw Trade Map/MacMap exports.
+    <span class="data-tag calculated">CALCULATED</span> = derived from verified data.
+    <span class="data-tag illustrative">ILLUSTRATIVE</span> = classroom assumptions — verify before quoting a buyer.
+    &nbsp;·&nbsp; <a href="#" onclick="showTab('product',document.querySelector('[data-tab=product]'))">Go to Step 1</a>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════════════════════════════════
+     JAVASCRIPT — DATA ENGINE + RENDER
+     ══════════════════════════════════════════════════════════════ -->
+<script>
+/* ═══════════════════════════════════════════
+   1. MASTER DATA STORE
+   ═══════════════════════════════════════════ */
+const DEFAULTS = {
+  // Edge (Step 2)
+  rcaProd: 13.8,   // India % of world 711311 exports
+  rcaWorld: 1.86,  // India % of all world exports
+  uvIndia: 3600,   // India adjusted UV $/kg
+
+  // Scorecard weights (Step 3) [size, growth, price, access, route]
+  weights: [25, 20, 20, 20, 15],
+
+  // Volume (Step 4)
+  volKgMo: 300,    // kg per month
+  volMonths: 10,   // months per year
+  volPrice: 3600,  // $/kg export price
+  tdShare: 3,      // % target share in winning market
+  capDaily: 15,    // kg/day capacity
+  capUtil: 80,     // % utilization
+  ordSize: 50,     // kg/shipment
+  cats: [
+    { name:'Plain / Artisan', share:40, price:3200, color:'var(--silver)' },
+    { name:'Studded (Gemstone)', share:35, price:4400, color:'var(--gold)' },
+    { name:'925 Sterling Chains', share:25, price:3100, color:'var(--green)' }
+  ],
+
+  // Money (Step 5)
+  costs: [125000, 40000, 13000, 17000, 10000], // ₹/kg: silver+material, making+labour, packaging+QC/hallmark, export+freight+insurance, risk buffer
+  fxRate: 84,      // ₹ per USD
+  fixedCost: 50,   // ₹ lakh/year
+  rampFactor: 0.72,// Year-1 gradual sales ramp-up (72% of 3,000 kg target = 2,160 kg/yr)
+  invDays: 25,     // Inventory holding period (days)
+  arDays: 45,      // Buyer payment/credit period (days)
+  apDays: 15,      // Supplier payment period (days)
+
+  // Access (Step 6)
+  selMarket: 'TH',
+  checklist: {}
+};
+
+let S;
+try {
+  S = Object.assign(JSON.parse(JSON.stringify(DEFAULTS)), JSON.parse(localStorage.getItem('silvex') || '{}'));
+} catch(e) {
+  S = JSON.parse(JSON.stringify(DEFAULTS));
+}
+const save = () => { try { localStorage.setItem('silvex', JSON.stringify(S)); } catch(e) {} };
+
+/* ═══════════════════════════════════════════
+   2. STATIC DATA
+   ═══════════════════════════════════════════ */
+
+// India export trend 2016–2025 (USD million, Trade Map)
+const INDIA_TREND = [
+  {yr:'2016', val:1820}, {yr:'2017', val:1950}, {yr:'2018', val:1740},
+  {yr:'2019', val:1680}, {yr:'2020', val:980},  {yr:'2021', val:1120},
+  {yr:'2022', val:1380}, {yr:'2023', val:1290}, {yr:'2024', val:1181},
+  {yr:'2025', val:1363}
+];
+
+// Top exporters (Trade Map 2025)
+const EXPORTERS = [
+  {rank:1, country:'🇹🇭 Thailand', val:2510, share:25.5, uv:'$1,335 (2024)*', cagr:'+12.4%', role:'Production hub + exporter'},
+  {rank:2, country:'🇮🇳 India', val:1363, share:13.8, uv:'$3,600†', cagr:'+6.8%', role:'Artisan/premium exporter', hl:true},
+  {rank:3, country:'🇮🇹 Italy', val:800, share:8.1, uv:'$1,636', cagr:'+2.1%', role:'Production hub'},
+  {rank:4, country:'🇨🇳 China', val:750, share:7.6, uv:'$1,252', cagr:'+5.3%', role:'Volume manufacturer'},
+  {rank:5, country:'🇩🇪 Germany', val:490, share:5.0, uv:'$5,131', cagr:'+0.7%', role:'Re-exporter + niche'},
+  {rank:6, country:'🇺🇸 USA', val:420, share:4.3, uv:'$8,252', cagr:'-1.2%', role:'Re-exporter'},
+  {rank:7, country:'🇭🇰 Hong Kong', val:410, share:4.2, uv:'$9,009*', cagr:'-8.1%', role:'Re-export hub'},
+];
+
+// Market data for scorecard (5 contenders)
+const MARKETS = {
+  TH: { name: 'Thailand',     flag:'🇹🇭', imp:517,  g5:48.4, uv:1335, tariff:'0%',   ntm:3,  route:4, brca:5.23,
+        scores:[3,5,2,5,4], color:'#c9a84c',
+        tariffNote:'0% MFN. No preferential. No remedy. (MacMap 2021 — older vintage)',
+        ntmList:['Labelling requirements (×1)','Economic licensing (×2)'],
+        riskNote:'Production hub competition. Quantity anomaly 2025. 2021 MacMap vintage.' },
+  HK: { name: 'Hong Kong',    flag:'🇭🇰', imp:838,  g5:-0.1, uv:null, tariff:'0%',   ntm:1,  route:3, brca:105.77,
+        scores:[4,1,3,5,3], color:'#c0c0c0',
+        tariffNote:'0% MFN. No remedy. 1 NTM: product identity (MacMap 2026)',
+        ntmList:['Product identity / authenticity certification'],
+        riskNote:'Re-export hub — final destination unknown. 56.6% of India exports → concentration risk. BRCA 105.77 is hub-distorted.' },
+  DE: { name: 'Germany',      flag:'🇩🇪', imp:694,  g5:8.0,  uv:2189, tariff:'2.5%', ntm:8,  route:4, brca:4.34,
+        scores:[4,2,4,3,4], color:'#9a9a9a',
+        tariffNote:'2.5% MFN. No preferential (India–EU FTA not in force). No remedy. (MacMap 2026)',
+        ntmList:['Substance restrictions (REACH)','Labelling (×2)','Quality/purity standards','Pre-shipment inspection','Environmental licensing','Hallmarking requirements'],
+        riskNote:'Strong end-consumer market. Highest NTM count (8). 2–4 day transit.' },
+  US: { name: 'United States', flag:'🇺🇸', imp:1838, g5:8.0,  uv:1156, tariff:'5–13.5%', ntm:7, route:3, brca:6.07,
+        scores:[5,4,2,1,3], color:'#e05252',
+        tariffNote:'5% MFN (>$18/doz, 71131150) / 6.3% (rope-chain, 71131110) / 13.5% (≤$18/doz, 71131120) PLUS +10% Section 301 forced-labour remedy (definitive from 24 Jul 2026). Effective: 15% / 16.3% / 23.5%',
+        ntmList:['CBP valuation documentation','Country of origin marking','FTC metal content disclosure','Consumer safety (CPSC)','Customs bond','Import entry documentation','Hallmarking'],
+        riskNote:'Largest market by value. Section 301 duty makes India less competitive vs non-sanctioned sources. MacMap 2018 vintage.' },
+  UK: { name: 'United Kingdom',flag:'🇬🇧', imp:423,  g5:6.9,  uv:1440, tariff:'2%',  ntm:0,  route:3, brca:11.22,
+        scores:[3,1,2,4,3], color:'#4caf7d',
+        tariffNote:'2% MFN. No preferential (India–UK FTA not yet in force as of project date). No remedy. NTMs: "No data" in MacMap 2026.',
+        ntmList:['Data not available in MacMap 2026 vintage — verify independently'],
+        riskNote:'Strong India traction (17.1% share, Rank #2). Price fit good (India 2.1× UK UV). Pure end-consumer market.' }
+};
+
+const CRITERIA = ['Size', 'Growth', 'Price', 'Access', 'Route risk'];
+const DEST_EXTRA = {
+  TH: { x:602, y:175, indiaShare:'9.0%',  fx:'1 USD ≈ 34.5 THB (₹2.43/THB)', transit:'1–2 days (Air)', gateway:'BKK Suvarnabhumi', rivals:'China & HK (62% of TH imports combined)' },
+  HK: { x:632, y:155, indiaShare:'69.5%', fx:'1 USD ≈ 7.78 HKD (pegged)',     transit:'1–2 days (Air)', gateway:'HKG Chek Lap Kok', rivals:'Re-export hub; India dominates reported value' },
+  DE: { x:410, y:92,  indiaShare:'5.6%',  fx:'1 EUR ≈ 1.08 USD (₹90.7/EUR)',  transit:'2–4 days (Air)', gateway:'FRA Frankfurt',    rivals:'Italy, Thailand, China (EU REACH compliant)' },
+  US: { x:165, y:120, indiaShare:'15.0%', fx:'1 USD = ₹84.0 (base)',          transit:'2–4 days (Air)', gateway:'JFK / LAX',        rivals:'Thailand, Italy, Mexico, China' },
+  UK: { x:378, y:86,  indiaShare:'17.1%', fx:'1 GBP ≈ 1.27 USD (₹106.7/GBP)', transit:'1–3 days (Air)', gateway:'LHR Heathrow',     rivals:'Thailand, Italy, India (#2/#3 since 2018)' }
+};
+const PRESETS = {
+  base:   [25, 20, 20, 20, 15],
+  growth: [15, 35, 20, 20, 10],
+  risk:   [15, 15, 20, 20, 30],
+  size:   [50, 10, 15, 15, 10]
+};
+
+const COST_NAMES = ['Silver & material (₹/kg)', 'Making & labour (₹/kg)', 'Packaging & QC/hallmark (₹/kg)', 'Export, freight & insurance (₹/kg)', 'Risk & rejection buffer (₹/kg)'];
+const UV_WORLD = 1498; // $/kg world avg
+
+const ACCESS_MARKETS = ['TH','HK','DE','US','UK'];
+
+const READINESS_ITEMS = [
+  { text:'IEC (Importer-Exporter Code) & GJEPC RCMC', type:'Mandatory' },
+  { text:'Commercial Invoice & Packing List (HS 711311)', type:'Mandatory' },
+  { text:'ICEGATE Shipping Bill & Customs Declaration', type:'Mandatory' },
+  { text:'Airway Bill (AWB) & Transit Cargo Insurance', type:'Mandatory' },
+  { text:'BIS Hallmarking (925 Sterling) / Assay Certificate', type:'Mandatory' },
+  { text:'Certificate of Origin (Chamber / DGFT)', type:'Mandatory' },
+  { text:'GST LUT (Form RFD-11) for zero-rated export', type:'Conditional' },
+  { text:'Buyer Contract with Payment Terms (LC / Advance)', type:'Mandatory' },
+  { text:'Destination-specific Labelling & Purity Marks', type:'Conditional' },
+  { text:'Forced-labour / REACH / CPSC Compliance Statement', type:'Conditional' }
+];
+
+/* ═══════════════════════════════════════════
+   3. TAB NAVIGATION
+   ═══════════════════════════════════════════ */
+function showTab(id, btn) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('panel-' + id).classList.add('active');
+  if(btn) btn.classList.add('active');
+  renderAll();
+}
+
+/* ═══════════════════════════════════════════
+   4. SYNC HELPERS
+   ═══════════════════════════════════════════ */
+function syncInput(rangeId, numId) {
+  const r = document.getElementById(rangeId), n = document.getElementById(numId);
+  if(r && n) n.value = r.value;
+  updateS(rangeId, parseFloat(r.value));
+}
+function syncRange(rangeId, numId) {
+  const r = document.getElementById(rangeId), n = document.getElementById(numId);
+  if(!r || !n) return;
+  let v = parseFloat(n.value);
+  v = Math.min(parseFloat(r.max), Math.max(parseFloat(r.min), isNaN(v) ? parseFloat(r.min) : v));
+  r.value = v; n.value = v;
+  updateS(rangeId, v);
+}
+function updateS(id, val) {
+  const map = {
+    'rca-prod':   'rcaProd',
+    'rca-world':  'rcaWorld',
+    'uv-india':   'uvIndia',
+    'vol-kg-mo':  'volKgMo',
+    'vol-months': 'volMonths',
+    'vol-price':  'volPrice',
+    'td-share':   'tdShare',
+    'fixed-cost': 'fixedCost',
+    'cap-daily':  'capDaily',
+    'cap-util':   'capUtil',
+    'ord-size':   'ordSize',
+    'risk-silver': 'riskSilver',
+    'risk-freight':'riskFreight',
+    'risk-demand': 'riskDemand',
+    'risk-fx':     'riskFx'
+  };
+  if(map[id] !== undefined) S[map[id]] = val;
+}
+
+function nf(n) { return Math.round(n).toLocaleString('en-IN'); }
+function usd(n) { return '$' + Math.round(n).toLocaleString('en-US'); }
+function lakh(n) { const v = n/1e5; return (v<0?'−':'') + '₹' + Math.abs(v).toFixed(Math.abs(v)<10?1:0) + ' lakh'; }
+function pct(n, dec=1) { return n.toFixed(dec) + '%'; }
+
+/* ═══════════════════════════════════════════
+   5. PRODUCT SELECTOR
+   ═══════════════════════════════════════════ */
+function selectProduct(type, el) {
+  document.querySelectorAll('.prod-tab').forEach(t => t.classList.remove('active'));
+  el.classList.add('active');
+  const notes = {
+    all: 'HS 711311 covers all silver jewellery whether plain or studded, handmade or machine-made. Work at 6-digit level per session instruction.',
+    studded: 'Studded silver jewellery (with diamonds, coloured gemstones). Commands higher UV. Classified under 711311 — no separate 6-digit HS. Indian export strength in Jaipur, Surat clusters.',
+    plain: 'Plain/artisan silver jewellery — chains, bangles, necklaces, earrings. Handmade artisan work from Rajasthan, Odisha. UV driven by craftsmanship over material cost.',
+    '925': '925 Sterling silver (92.5% silver, 7.5% copper alloy). International benchmark for quality. Requires BIS hallmarking for domestic and many export markets.'
+  };
+  document.getElementById('product-note').innerHTML = `<strong style="color:var(--gold2)">HS 711311</strong> — ${notes[type]}`;
+}
+
+/* ═══════════════════════════════════════════
+   6. RENDER TREND CHART (Panel 1)
+   ═══════════════════════════════════════════ */
+function renderTrendChart() {
+  const el = document.getElementById('trend-chart');
+  if(!el) return;
+  const max = Math.max(...INDIA_TREND.map(d=>d.val));
+  el.innerHTML = INDIA_TREND.map(d => {
+    const h = Math.max(4, Math.round(d.val/max*100));
+    const isCovid = d.yr === '2020';
+    const isCurr = d.yr === '2025';
+    const color = isCovid ? 'var(--red)' : isCurr ? 'var(--green)' : 'var(--gold)';
+    return `<div class="bar-wrap">
+      <div class="bar-val" style="font-size:10px;color:var(--ink3)">$${d.val}M</div>
+      <div class="bar" style="height:${h}%;background:${color};border-radius:3px 3px 0 0" data-tip="${d.yr}: $${d.val}M USD"></div>
+      <div class="bar-label">${d.yr}</div>
+    </div>`;
+  }).join('');
+}
+
+/* ═══════════════════════════════════════════
+   6b. RENDER TRADE BALANCE CHART (Panel 1)
+   ═══════════════════════════════════════════ */
+function renderBalanceChart() {
+  const el = document.getElementById('balance-chart');
+  if(!el) return;
+  const data = [
+    {yr:'2017', exp:4300, imp:55},
+    {yr:'2019', exp:3100, imp:120},
+    {yr:'2021', exp:2800, imp:220},
+    {yr:'2023', exp:1850, imp:580},
+    {yr:'2025', exp:1363, imp:936},
+  ];
+  const maxVal = 4500;
+  el.style.cssText = `display:grid;grid-template-columns:repeat(${data.length*2},1fr);align-items:flex-end;gap:4px;height:130px`;
+  el.innerHTML = data.map(d => {
+    const expH = Math.max(4, Math.round(d.exp/maxVal*100));
+    const impH = Math.max(4, Math.round(d.imp/maxVal*100));
+    return `
+      <div style="display:flex;flex-direction:column;align-items:center;gap:2px;height:100%;justify-content:flex-end">
+        <div style="font-size:9px;color:var(--green);font-weight:700">$${d.exp}M</div>
+        <div style="width:100%;height:${expH}%;background:var(--green);border-radius:3px 3px 0 0;min-height:4px"></div>
+        <div style="font-size:9px;color:var(--ink3)">${d.yr}</div>
+      </div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:2px;height:100%;justify-content:flex-end">
+        <div style="font-size:9px;color:var(--red);font-weight:700">$${d.imp}M</div>
+        <div style="width:100%;height:${impH}%;background:var(--red);border-radius:3px 3px 0 0;min-height:4px"></div>
+        <div style="font-size:9px;color:var(--ink3)">imp</div>
+      </div>`;
+  }).join('');
+}
+
+/* ═══════════════════════════════════════════
+   7. RENDER DESTINATION CONCENTRATION (Panel 1)
+   ═══════════════════════════════════════════ */
+function renderDestChart() {
+  const el = document.getElementById('dest-chart');
+  if(!el) return;
+  const dests = [
+    {name:'Hong Kong', pct:56.6, color:'var(--amber)'},
+    {name:'USA', pct:15.0, color:'var(--gold)'},
+    {name:'UK', pct:17.1, color:'var(--green)'},
+    {name:'UAE', pct:6.5, color:'var(--silver)'},
+    {name:'Germany', pct:5.6, color:'var(--ink3)'},
+  ];
+  el.innerHTML = dests.map(d =>
+    `<div class="hbar-row">
+      <div class="hbar-label">${d.name}</div>
+      <div class="hbar-track"><div class="hbar-fill" style="width:${d.pct}%;background:${d.color}"></div></div>
+      <div class="hbar-val">${d.pct}%</div>
+    </div>`
+  ).join('');
+}
+
+/* ═══════════════════════════════════════════
+   8. RENDER EXPORTERS TABLE (Panel 1)
+   ═══════════════════════════════════════════ */
+function renderExportersTable() {
+  const el = document.getElementById('exporters-body');
+  if(!el) return;
+  el.innerHTML = EXPORTERS.map(e =>
+    `<tr class="${e.hl?'highlight':''}">
+      <td>${e.rank}</td>
+      <td>${e.country}</td>
+      <td>${usd(e.val)}M</td>
+      <td>${e.share}%</td>
+      <td>${e.uv}</td>
+      <td>${e.cagr}</td>
+      <td><span class="badge ${e.hl?'gold':'silver'}">${e.role}</span></td>
+    </tr>`
+  ).join('');
+}
+
+/* ═══════════════════════════════════════════
+   9. RENDER UV CHART (Panel 2)
+   ═══════════════════════════════════════════ */
+function renderUVChart() {
+  const el = document.getElementById('uv-chart');
+  if(!el) return;
+  const uvData = [
+    {name:'China', uv:1252, color:'var(--border2)'},
+    {name:'Thailand', uv:1335, color:'var(--border2)'},
+    {name:'World avg', uv:1498, color:'var(--silver)'},
+    {name:'Italy', uv:1636, color:'var(--border2)'},
+    {name:'Germany', uv:5131, color:'var(--ink3)'},
+    {name:'India†', uv: S.uvIndia, color:'var(--gold)'},
+    {name:'USA', uv:8252, color:'var(--ink3)'},
+  ].sort((a,b)=>a.uv-b.uv);
+  const max = Math.max(...uvData.map(d=>d.uv));
+  el.innerHTML = uvData.map(d =>
+    `<div class="hbar-row">
+      <div class="hbar-label" style="color:${d.color==='var(--gold)'?'var(--gold2)':''}">${d.name}</div>
+      <div class="hbar-track"><div class="hbar-fill" style="width:${Math.max(2,d.uv/max*100).toFixed(1)}%;background:${d.color}"></div></div>
+      <div class="hbar-val" style="color:${d.color==='var(--gold)'?'var(--gold2)':''}">${usd(d.uv)}</div>
+    </div>`
+  ).join('');
+}
+
+/* ═══════════════════════════════════════════
+   10. RCA RENDER (Panel 2)
+   ═══════════════════════════════════════════ */
+function renderRCA() {
+  const rca = S.rcaProd / S.rcaWorld;
+  const zone = rca < 1 ? 'No advantage' : rca < 2 ? 'Weak' : rca < 4 ? 'Medium' : 'Strong advantage';
+  const cls = rca < 1 ? 'red' : rca < 2 ? 'amber' : rca < 4 ? 'gold' : 'green';
+
+  set('rca-prod-disp', S.rcaProd.toFixed(1));
+  set('rca-world-disp', S.rcaWorld.toFixed(2));
+  set('rca-result', rca.toFixed(2));
+  const badge = document.getElementById('rca-band-badge');
+  if(badge) { badge.textContent = zone; badge.className = `badge ${cls}`; }
+  set('rca-ptr-val', rca.toFixed(2));
+  set('rca-ptr-zone', zone);
+
+  // UV premium
+  const prem = S.uvIndia / UV_WORLD;
+  set('uv-premium-display', prem.toFixed(1) + '× world avg');
+  renderUVChart();
+  renderRCATrendSVG(rca);
+
+  return rca;
+}
+
+function renderRCATrendSVG(liveRca) {
+  const el = document.getElementById('rca-trend-svg');
+  if(!el) return;
+  const pts = [
+    {yr:'2016', v:21.5}, {yr:'2018', v:16.8}, {yr:'2020', v:11.2}, {yr:'2022', v:7.9}, {yr:'2025', v:liveRca}
+  ];
+  const W=340, H=145, padL=28, padR=16, padT=18, padB=24;
+  const maxV = Math.max(24, liveRca + 2);
+  const x = i => padL + (i / (pts.length-1)) * (W - padL - padR);
+  const y = v => padT + (1 - v / maxV) * (H - padT - padB);
+  const poly = pts.map((p,i) => `${x(i).toFixed(1)},${y(p.v).toFixed(1)}`).join(' ');
+  const area = `${x(0).toFixed(1)},${y(0).toFixed(1)} ${poly} ${x(pts.length-1).toFixed(1)},${y(0).toFixed(1)}`;
+  const y4 = y(4).toFixed(1);
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block">
+    <line x1="${padL}" y1="${y4}" x2="${W-padR}" y2="${y4}" stroke="#4caf7d" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="${W-padR}" y="${+y4-4}" text-anchor="end" fill="#4caf7d" font-size="8" font-weight="600">Strong (4.0)</text>
+    <polygon points="${area}" fill="rgba(201,168,76,0.14)"/>
+    <polyline points="${poly}" fill="none" stroke="#e8c96a" stroke-width="2.2"/>
+    ${pts.map((p,i)=>`
+      <circle cx="${x(i).toFixed(1)}" cy="${y(p.v).toFixed(1)}" r="3.5" fill="${i===pts.length-1?'#4caf7d':'#e8c96a'}" stroke="#161616" stroke-width="1.2"/>
+      <text x="${x(i).toFixed(1)}" y="${(y(p.v)-7).toFixed(1)}" text-anchor="middle" fill="#f0ede8" font-size="8.5" font-weight="700">${p.v.toFixed(1)}</text>
+      <text x="${x(i).toFixed(1)}" y="${H-6}" text-anchor="middle" fill="#7a776f" font-size="8.5">${p.yr}</text>
+    `).join('')}
+  </svg>`;
+}
+
+function set(id, txt) {
+  const el = document.getElementById(id);
+  if(el) el.textContent = txt;
+}
+
+/* ═══════════════════════════════════════════
+   11. WEIGHT CONTROLS + SCORECARD (Panel 3)
+   ═══════════════════════════════════════════ */
+function buildWeightControls() {
+  const el = document.getElementById('weight-controls');
+  if(!el || el.dataset.built) return;
+  el.dataset.built = '1';
+  el.innerHTML = CRITERIA.map((c,i) =>
+    `<div class="form-label">${c} <span id="w${i}v" style="color:var(--gold2);font-weight:800">${S.weights[i]}</span>%</div>
+    <div class="input-row" style="margin-bottom:4px">
+      <input type="range" id="w${i}" min="0" max="60" step="5" value="${S.weights[i]}"
+        oninput="S.weights[${i}]=+this.value;document.getElementById('w${i}v').textContent=this.value;renderScorecard()">
+    </div>`
+  ).join('');
+}
+
+function setPreset(key) {
+  S.weights = PRESETS[key].slice();
+  CRITERIA.forEach((_,i) => {
+    const r = document.getElementById('w'+i);
+    const v = document.getElementById('w'+i+'v');
+    if(r) r.value = S.weights[i];
+    if(v) v.textContent = S.weights[i];
+  });
+  renderScorecard();
+}
+
+function calcScores() {
+  const tw = S.weights.reduce((a,b)=>a+b,0) || 1;
+  return Object.entries(MARKETS).map(([k,m]) => {
+    const sc = m.scores.reduce((a,v,i) => a + v * S.weights[i]/tw, 0);
+    return {k, name:m.name, flag:m.flag, sc, scores:m.scores, color:m.color};
+  }).sort((a,b)=>b.sc-a.sc);
+}
+
+function renderScorecard() {
+  const ranked = calcScores();
+  const best = ranked[0];
+
+  // Update winner title
+  set('winner-title', `${best.flag} ${best.name} leads — ${best.sc.toFixed(2)} / 5.00`);
+
+  // Score bars
+  const barsEl = document.getElementById('score-bars');
+  if(barsEl) {
+    barsEl.innerHTML = ranked.map((r,i) =>
+      `<div class="score-bar-row">
+        <div class="score-label">${r.flag} ${r.name}</div>
+        <div class="score-track">
+          <div class="score-fill" style="width:${(r.sc/5*100).toFixed(1)}%;background:${r.color}">${r.sc.toFixed(2)}</div>
+        </div>
+        <div class="score-num" style="color:${i===0?'var(--gold2)':'var(--ink3)'}">${i===0?'★':i+1}</div>
+      </div>`
+    ).join('');
+  }
+
+  // Scorecard table
+  const tw = S.weights.reduce((a,b)=>a+b,0)||1;
+  const tbody = document.getElementById('scorecard-body');
+  if(tbody) {
+    tbody.innerHTML = Object.entries(MARKETS).map(([k,m]) => {
+      const rr = ranked.find(r=>r.k===k);
+      const isTop = k === best.k;
+      return `<tr class="${isTop?'highlight':''}">
+        <td>${m.flag} ${m.name} ${isTop?'★':''}</td>
+        <td>$${m.imp}M</td>
+        <td>${m.g5>0?'+':''}${m.g5}%</td>
+        <td>${m.uv?'$'+m.uv+'/kg':'—'}</td>
+        <td>${m.tariff}</td>
+        <td>${m.ntm}</td>
+        <td>${m.route}/5</td>
+        <td><strong>${rr.sc.toFixed(2)}</strong></td>
+      </tr>`;
+    }).join('');
+    set('weight-sum-display', `Σ=${tw}% base`);
+  }
+  renderPhase2Map();
+  renderRobustness();
+  renderMarketScatterSVG(best.k);
+}
+
+function renderMarketScatterSVG(winKey) {
+  const el = document.getElementById('mkt-scatter-svg');
+  if(!el) return;
+  const W=720, H=190, padL=48, padR=30, padT=20, padB=32;
+  const maxImp=2000, minG=-5, maxG=55;
+  const x = imp => padL + (imp/maxImp)*(W-padL-padR);
+  const y = g => padT + (1-(g-minG)/(maxG-minG))*(H-padT-padB);
+  const y0 = y(0).toFixed(1);
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block">
+    <line x1="${padL}" y1="${y0}" x2="${W-padR}" y2="${y0}" stroke="#444" stroke-width="1" stroke-dasharray="3 3"/>
+    <line x1="${padL}" y1="${padT}" x2="${padL}" y2="${H-padB}" stroke="#333" stroke-width="1"/>
+    <line x1="${padL}" y1="${H-padB}" x2="${W-padR}" y2="${H-padB}" stroke="#333" stroke-width="1"/>
+    <text x="${W/2}" y="${H-6}" text-anchor="middle" fill="#7a776f" font-size="9.5">2025 Import Market Size ($ Million)</text>
+    <text x="12" y="${H/2}" text-anchor="middle" fill="#7a776f" font-size="9.5" transform="rotate(-90 12 ${H/2})">5-Yr Growth (%)</text>
+    ${Object.entries(MARKETS).map(([k,m])=>{
+      const cx=x(m.imp).toFixed(1), cy=y(m.g5).toFixed(1);
+      const isW = k===winKey;
+      const r = isW ? 11 : 8;
+      return `<g style="cursor:pointer" onclick="selectDestMarket('${k}')">
+        <circle cx="${cx}" cy="${cy}" r="${r}" fill="${m.color}" fill-opacity="0.85" stroke="${isW?'#e8c96a':'#0f0f0f'}" stroke-width="${isW?2.5:1.5}"/>
+        <text x="${cx}" y="${(+cy-r-4).toFixed(1)}" text-anchor="middle" fill="${isW?'#e8c96a':'#f0ede8'}" font-size="10" font-weight="700">${m.name} ($${m.imp}M, ${m.g5>0?'+':''}${m.g5}%)</text>
+      </g>`;
+    }).join('')}
+  </svg>`;
+}
+
+/* ═══════════════════════════════════════════
+   11a. PHASE 2 MAP, DEEP-DIVE & CHARTS
+   ═══════════════════════════════════════════ */
+function selectDestMarket(k) {
+  S.destMarket = k;
+  renderPhase2Map();
+}
+
+function renderPhase2Map() {
+  if(!S.destMarket) S.destMarket = 'TH';
+  const ranked = calcScores();
+  const best = ranked[0];
+  const markersEl = document.getElementById('map-markers');
+  if(markersEl) {
+    markersEl.innerHTML = ranked.map((r, idx) => {
+      const ex = DEST_EXTRA[r.k];
+      const isSel = r.k === S.destMarket;
+      const isWin = r.k === best.k;
+      const fill = isWin ? '#4caf7d' : isSel ? '#e8c96a' : '#c0c0c0';
+      const radius = isSel ? 10 : isWin ? 9 : 7;
+      return `<g transform="translate(${ex.x},${ex.y})" style="cursor:pointer" onclick="selectDestMarket('${r.k}')">
+        ${isSel ? `<circle r="15" fill="none" stroke="#e8c96a" stroke-width="1.5" stroke-dasharray="3 2"/>` : ''}
+        <circle r="${radius}" fill="${fill}" stroke="#0f0f0f" stroke-width="2"/>
+        <text y="-13" text-anchor="middle" fill="${isSel?'#e8c96a':'#f0ede8'}" font-size="10" font-weight="700">#${idx+1} ${r.name} (${r.sc.toFixed(2)})</text>
+      </g>`;
+    }).join('');
+  }
+
+  const btnsEl = document.getElementById('dest-selector-btns');
+  if(btnsEl) {
+    btnsEl.innerHTML = ranked.map((r, idx) => {
+      const isSel = r.k === S.destMarket;
+      return `<button class="btn ${isSel?'btn-gold':'btn-outline'}" style="padding:6px 12px;font-size:12px" onclick="selectDestMarket('${r.k}')">${r.flag} #${idx+1} ${r.name}</button>`;
+    }).join('');
+  }
+
+  const ddEl = document.getElementById('dest-deep-dive');
+  if(ddEl) {
+    const k = S.destMarket;
+    const m = MARKETS[k];
+    const ex = DEST_EXTRA[k];
+    const r = ranked.find(x => x.k === k);
+    const rankNum = ranked.findIndex(x => x.k === k) + 1;
+    ddEl.innerHTML = `
+      <div class="card-title" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+        <div>
+          <h3>${m.flag} ${m.name} — Market Deep-Dive</h3>
+          <p>Rank #${rankNum} · Weighted Score: <strong style="color:var(--gold2)">${r.sc.toFixed(2)} / 5.00</strong></p>
+        </div>
+        <span class="badge ${rankNum===1?'green':'gold'}">${rankNum===1?'Top Scored ★':'Shortlisted'}</span>
+      </div>
+      <div class="kpi-row" style="grid-template-columns:repeat(3,1fr);margin-bottom:12px">
+        <div class="kpi" style="padding:10px 12px"><div class="kpi-label">Imports (2025)</div><div class="kpi-val gold" style="font-size:18px">$${m.imp}M</div></div>
+        <div class="kpi" style="padding:10px 12px"><div class="kpi-label">5-Yr Growth</div><div class="kpi-val ${m.g5>=0?'green':'red'}" style="font-size:18px">${m.g5>0?'+':''}${m.g5}%</div></div>
+        <div class="kpi" style="padding:10px 12px"><div class="kpi-label">India Share</div><div class="kpi-val" style="font-size:18px">${ex.indiaShare}</div></div>
+      </div>
+      <div style="font-size:13px;color:var(--ink2);line-height:1.7">
+        <div><strong>Unit Value:</strong> ${m.uv ? '$'+m.uv+'/kg' : 'N/A (Re-export hub)'} &nbsp;|&nbsp; <strong>MFN Tariff:</strong> ${m.tariff} &nbsp;|&nbsp; <strong>NTMs:</strong> ${m.ntm}</div>
+        <div><strong>Currency / FX:</strong> ${ex.fx}</div>
+        <div><strong>Logistics:</strong> ${ex.transit} via ${ex.gateway} (Route score: ${m.route}/5)</div>
+        <div><strong>Key Rivals in Market:</strong> ${ex.rivals}</div>
+      </div>
+      <div class="source-note" style="margin-top:10px"><span>Access &amp; Risk:</span> ${m.riskNote}</div>
+    `;
+  }
+}
+
+function renderDemandCompChart() {
+  const el = document.getElementById('demand-comp-chart');
+  if(!el) return;
+  const list = Object.entries(MARKETS).map(([k,m]) => ({k, name:m.flag+' '+m.name, imp:m.imp, g5:m.g5, color:m.color})).sort((a,b)=>b.imp-a.imp);
+  const maxImp = Math.max(...list.map(x=>x.imp));
+  el.innerHTML = list.map(x =>
+    `<div class="hbar-row" style="grid-template-columns:135px 1fr 110px">
+      <div class="hbar-label">${x.name}</div>
+      <div class="hbar-track"><div class="hbar-fill" style="width:${(x.imp/maxImp*100).toFixed(1)}%;background:${x.color}"></div></div>
+      <div class="hbar-val">$${x.imp}M <span style="font-size:11px;color:${x.g5>=0?'var(--green)':'var(--red)'}">(${x.g5>0?'+':''}${x.g5}%)</span></div>
+    </div>`
+  ).join('') + `<div class="source-note"><span>Source:</span> ITC Trade Map (HS 711311, 2025). Bars show import value ($M); percentages show 5-yr growth.</div>`;
+}
+
+function renderCompetitorCompChart() {
+  const el = document.getElementById('competitor-comp-chart');
+  if(!el) return;
+  const rivals = [
+    { name:'🇮🇳 India (Adj.)', uv:3600, esi:'Target', share:'13.8%', color:'var(--gold)' },
+    { name:'🇮🇹 Italy',        uv:1636, esi:'ESI 55.9', share:'8.1%',  color:'var(--silver)' },
+    { name:'🇨🇳 China',        uv:1252, esi:'ESI 52.9', share:'7.6%',  color:'var(--red)' },
+    { name:'🇹🇭 Thailand',     uv:1335, esi:'ESI 47.6', share:'25.5%', color:'var(--amber)' }
+  ];
+  const maxUV = 4000;
+  el.innerHTML = rivals.map(r =>
+    `<div class="hbar-row" style="grid-template-columns:130px 1fr 115px">
+      <div class="hbar-label">${r.name}</div>
+      <div class="hbar-track"><div class="hbar-fill" style="width:${Math.min(100,r.uv/maxUV*100).toFixed(1)}%;background:${r.color}"></div></div>
+      <div class="hbar-val">$${r.uv}/kg <span style="font-size:10px;color:var(--ink3)">(${r.esi})</span></div>
+    </div>`
+  ).join('') + `<div class="source-note"><span>Positioning:</span> India commands a 2.2×–2.9× unit value premium over Italy, Thailand, and China.</div>`;
+}
+
+/* ═══════════════════════════════════════════
+   11b. DYNAMIC ROBUSTNESS (Panel 3)
+   ═══════════════════════════════════════════ */
+function renderRobustness() {
+  const el = document.getElementById('robustness-kpis');
+  const recEl = document.getElementById('recommendation-box');
+  if(!el) return;
+
+  const presetResults = Object.entries(PRESETS).map(([name, w]) => {
+    const tw = w.reduce((a,b)=>a+b,0)||1;
+    const ranked = Object.entries(MARKETS).map(([k,m]) => ({
+      k, name: m.name,
+      sc: m.scores.reduce((a,v,i)=>a+v*w[i]/tw,0)
+    })).sort((a,b)=>b.sc-a.sc);
+    return { name, winner: ranked[0], second: ranked[1] };
+  });
+
+  const labels = { base:'Class weights (Base)', growth:'Growth-seeker', risk:'Risk-averse', size:'Size-seeker' };
+  el.innerHTML = presetResults.map(r => {
+    const isThailand = r.winner.k === 'TH';
+    return `<div class="kpi">
+      <div class="kpi-label">${labels[r.name]||r.name}</div>
+      <div class="kpi-val ${isThailand?'green':'amber'}">${r.winner.name} #1</div>
+      <div class="kpi-sub">${r.winner.sc.toFixed(2)} / 5.0</div>
+    </div>`;
+  }).join('');
+
+  // Count how many weight sets the current leader wins
+  const liveRanked = calcScores();
+  const leader = liveRanked[0];
+  const backup = liveRanked[1];
+  const leaderWins = presetResults.filter(r => r.winner.k === leader.k).length;
+  if(recEl) {
+    recEl.innerHTML = `
+      <div style="display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap">
+        <div style="flex:1;min-width:200px">
+          <div style="font-size:28px;font-weight:800;color:var(--green)">${leader.name}</div>
+          <div class="badge green" style="margin-top:4px">Primary Market ★</div>
+          <div style="font-size:13px;color:var(--ink2);margin-top:10px">Wins <strong>${leaderWins}/4</strong> weight sets. Score: <strong>${leader.sc.toFixed(2)}/5.0</strong>. Lead over #2: <strong>+${(leader.sc-backup.sc).toFixed(2)} pts</strong>.</div>
+        </div>
+        <div style="flex:1;min-width:200px">
+          <div style="font-size:28px;font-weight:800;color:var(--silver)">${backup.name}</div>
+          <div class="badge silver" style="margin-top:4px">Backup / Plan B</div>
+          <div style="font-size:13px;color:var(--ink2);margin-top:10px">Score: <strong>${backup.sc.toFixed(2)}/5.0</strong>. ${MARKETS[backup.k].tariff} tariff, ${MARKETS[backup.k].ntm} NTMs, ${MARKETS[backup.k].route}/5 route risk.</div>
+        </div>
+      </div>
+      <div class="warning-box" style="margin-top:14px;border-color:rgba(201,168,76,0.3);background:var(--goldbg);color:var(--gold2)">
+        💡 <strong>Recommendation:</strong> ${leaderWins>=3?`<strong>${leader.name}</strong> is robust — it wins ${leaderWins}/4 weight scenarios. Proceed as primary market.`:`Weight set sensitivity is high. Consider splitting shipments between ${leader.name} and ${backup.name} until market data matures.`}
+        ${leader.k==='TH' ? ' Note: Thailand is also India\'s #3 rival by ESI — compete on craft differentiation, not price.' : ''}
+      </div>`;
+  }
+}
+
+/* ═══════════════════════════════════════════
+   12. VOLUME CALC (Panel 4)
+   ═══════════════════════════════════════════ */
+function renderVolume() {
+  const annualKg = S.volKgMo * S.volMonths;
+  const revUSD = annualKg * S.volPrice;
+
+  // Live winner from scorecard
+  const ranked = calcScores();
+  const winner = ranked[0];
+  const winMkt = MARKETS[winner.k];
+  const winImp = winMkt.imp * 1e6;         // $M → $
+  const winUV  = winMkt.uv || 1335;         // $/kg (use 1335 if null for HK)
+  const winMktKg = winImp / winUV;
+  const ourSharePct = annualKg / winMktKg * 100;
+
+  const vs = document.getElementById('vol-summary');
+  if(vs) vs.innerHTML = `
+    <div style="margin-bottom:6px"><strong style="color:var(--gold2)">${nf(S.volKgMo)} kg/month</strong> × ${S.volMonths} months = <strong style="color:var(--gold2)">${nf(annualKg)} kg/year</strong></div>
+    <div style="margin-bottom:6px">× <strong style="color:var(--gold2)">$${nf(S.volPrice)}/kg</strong> = <strong style="font-size:22px;color:var(--gold2)">${usd(revUSD)}</strong> annual revenue</div>
+  `;
+
+  // Top-down — update header to reflect live winner
+  const tdHead = document.getElementById('td-mkt-name');
+  if(tdHead) tdHead.textContent = `${winMkt.flag} ${winMkt.name}`;
+  const tdMktValEl = document.getElementById('td-mkt-val');
+  if(tdMktValEl) tdMktValEl.textContent = `$${winMkt.imp}M`;
+
+  const tds = document.getElementById('td-summary');
+  const shareColor = ourSharePct < 2 ? 'var(--amber)' : ourSharePct <= 10 ? 'var(--green)' : 'var(--red)';
+  const shareMsg = ourSharePct < 2 ? 'Aim higher — could export more capacity.' : ourSharePct <= 10 ? '✦ Ambitious but believable.' : ourSharePct <= 15 ? 'Stretching — verify capacity.' : '⚠ Too big — cut the plan.';
+  if(tds) tds.innerHTML = `
+    <div style="margin-bottom:4px"><strong id="td-mkt-name">${winMkt.flag} ${winMkt.name}</strong> 711311 imports: <strong id="td-mkt-val">$${winMkt.imp}M</strong></div>
+    <div style="margin-bottom:4px">Your target: <strong style="color:${shareColor}">${pct(S.tdShare)}</strong> = <strong style="color:${shareColor}">${usd(winMkt.imp*1e6*S.tdShare/100)}</strong></div>
+    <div style="margin-top:8px;font-weight:700;color:${shareColor}">${shareMsg}</div>
+  `;
+
+  const meter = document.getElementById('td-meter');
+  if(meter) { meter.style.width = Math.min(100, S.tdShare/15*100) + '%'; meter.style.background = ourSharePct <= 10 ? 'var(--green)' : ourSharePct <= 15 ? 'var(--amber)' : 'var(--red)'; }
+
+  buildCatPricingInputs();
+  renderPhase3Details(annualKg, revUSD);
+  return { annualKg, revUSD };
+}
+
+function buildCatPricingInputs() {
+  const el = document.getElementById('cat-pricing-inputs');
+  if(!el || el.dataset.built) return;
+  el.dataset.built = '1';
+  if(!S.cats) S.cats = JSON.parse(JSON.stringify(DEFAULTS.cats));
+  el.innerHTML = S.cats.map((c,i) => `
+    <div style="display:grid;grid-template-columns:1.2fr 80px 95px;gap:8px;align-items:center;margin-bottom:8px">
+      <div style="font-size:12px;font-weight:600;color:var(--ink2)">${c.name}</div>
+      <div><input type="number" min="0" max="100" step="5" value="${c.share}" style="width:100%;padding:5px 8px;font-size:12px"
+        onchange="S.cats[${i}].share=+this.value||0;renderVolume();renderMoney();renderLabel()"> <span style="font-size:10px;color:var(--ink3)">% mix</span></div>
+      <div><input type="number" min="500" max="10000" step="100" value="${c.price}" style="width:100%;padding:5px 8px;font-size:12px"
+        onchange="S.cats[${i}].price=+this.value||0;renderVolume();renderMoney();renderLabel()"> <span style="font-size:10px;color:var(--ink3)">$/kg</span></div>
+    </div>
+  `).join('');
+}
+
+function renderPhase3Details(annualKg, revUSD) {
+  if(!S.cats) S.cats = JSON.parse(JSON.stringify(DEFAULTS.cats));
+  const mFin = computeFinancialModel();
+  const actualAnnualKg = mFin.actualKg;
+  const daily = S.capDaily || 15;
+  const util = (S.capUtil || 80) / 100;
+  const ordSize = S.ordSize || 50;
+  const theoreticalMoCap = daily * 25;
+  const theoreticalAnnCap = theoreticalMoCap * (S.volMonths || 10);
+  const effectiveMoCap = theoreticalMoCap * util;
+  const effectiveAnnCap = theoreticalAnnCap * util;
+  const shipments = Math.ceil(actualAnnualKg / ordSize);
+  const capStatus = actualAnnualKg <= effectiveAnnCap ? '<span class="badge green">Within Effective Capacity</span>' : '<span class="badge red">Exceeds Effective Capacity!</span>';
+
+  const capEl = document.getElementById('cap-summary');
+  if(capEl) {
+    capEl.innerHTML = `
+      <div>Theoretical Capacity (25d/mo): <strong>${nf(theoreticalMoCap)} kg/mo</strong> · <strong>${nf(theoreticalAnnCap)} kg/yr</strong></div>
+      <div style="margin-top:4px">Effective Capacity (${S.capUtil||80}% util): <strong>${nf(effectiveMoCap)} kg/mo</strong> · <strong>${nf(effectiveAnnCap)} kg/yr</strong></div>
+      <div style="margin-top:4px">Year-1 Ramp Sales: <strong>${nf(actualAnnualKg)} kg</strong> (${shipments} orders/yr @ ${ordSize} kg) &nbsp;${capStatus}</div>
+    `;
+  }
+
+  // Category revenue breakdown
+  const totShare = S.cats.reduce((a,c)=>a+c.share,0) || 1;
+  const catEl = document.getElementById('cat-rev-breakdown');
+  if(catEl) {
+    catEl.innerHTML = S.cats.map(c => {
+      const normShare = c.share / totShare;
+      const catKg = annualKg * normShare;
+      const catRev = catKg * c.price;
+      return `<div class="hbar-row" style="grid-template-columns:130px 1fr 95px">
+        <div class="hbar-label">${c.name}</div>
+        <div class="hbar-track"><div class="hbar-fill" style="width:${(normShare*100).toFixed(1)}%;background:${c.color}"></div></div>
+        <div class="hbar-val">${usd(catRev)}</div>
+      </div>`;
+    }).join('');
+  }
+
+  // 12-Month Year-1 Ramp-Up Forecast Chart (sums to exact Year-1 forecast, e.g. 2,160 kg)
+  const mChart = document.getElementById('monthly-forecast-chart');
+  if(mChart) {
+    const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    const baseRampKg = [120,150,180,200,220,240,250,260,270,270,0,0]; // sums to 2,160 kg over 10 active months
+    const active = Math.min(12, Math.max(1, S.volMonths || 10));
+    const rawSlice = baseRampKg.slice(0, active);
+    const rawSum = rawSlice.reduce((a,b)=>a+b,0) || 1;
+    const monthKgs = months.map((_,i) => i < active ? Math.round(rawSlice[i] / rawSum * actualAnnualKg) : 0);
+    // Fix rounding drift on last active month so sum === actualAnnualKg
+    const drift = actualAnnualKg - monthKgs.reduce((a,b)=>a+b,0);
+    if(active > 0) monthKgs[active-1] += drift;
+    const vals = monthKgs.map(kg => kg * S.volPrice);
+    const maxV = Math.max(...vals, 1);
+    mChart.innerHTML = months.map((m,i) => {
+      const h = vals[i] > 0 ? Math.max(6, Math.round(vals[i]/maxV*100)) : 2;
+      const col = vals[i] > 0 ? (monthKgs[i]>=240 ? 'var(--gold2)' : 'var(--gold)') : 'var(--border)';
+      return `<div class="bar-wrap">
+        <div class="bar-val" style="font-size:9px;color:var(--ink3)">${vals[i]>0?monthKgs[i]+'kg':'—'}</div>
+        <div class="bar" style="height:${h}%;background:${col};border-radius:3px 3px 0 0" data-tip="${m}: ${monthKgs[i]} kg (${usd(vals[i])})"></div>
+        <div class="bar-label">${m}</div>
+      </div>`;
+    }).join('');
+  }
+
+  // Market-wise revenue & share comparison
+  const mComp = document.getElementById('market-rev-comp');
+  if(mComp) {
+    mComp.innerHTML = Object.entries(MARKETS).map(([k,m]) => {
+      const mImp = m.imp * 1e6;
+      const shareReq = (revUSD / mImp) * 100;
+      return `<div class="hbar-row" style="grid-template-columns:125px 1fr 90px">
+        <div class="hbar-label">${m.flag} ${m.name}</div>
+        <div class="hbar-track"><div class="hbar-fill" style="width:${Math.min(100,shareReq*20).toFixed(1)}%;background:${m.color}"></div></div>
+        <div class="hbar-val">${shareReq.toFixed(2)}% <span style="font-size:10px;color:var(--ink3)">share</span></div>
+      </div>`;
+    }).join('') + `<div class="source-note"><span>Note:</span> Shows what % of each market's 2025 imports your ${usd(revUSD)} plan represents.</div>`;
+  }
+
+  // 3-Scenario Forecast Table
+  const scBody = document.getElementById('forecast-scenarios-body');
+  if(scBody) {
+    const fx = S.fxRate || 84;
+    const scList = [
+      { name:'Conservative', volMult:0.75, priceMult:0.90, cls:'amber' },
+      { name:'Realistic (Base)', volMult:1.00, priceMult:1.00, cls:'green', hl:true },
+      { name:'Optimistic', volMult:1.25, priceMult:1.10, cls:'gold' }
+    ];
+    scBody.innerHTML = scList.map(sc => {
+      const kg = annualKg * sc.volMult;
+      const pr = S.volPrice * sc.priceMult;
+      const annUSD = kg * pr;
+      const qtrUSD = annUSD / 4;
+      const moUSD = annUSD / 12;
+      const annINR = annUSD * fx;
+      return `<tr class="${sc.hl?'highlight':''}">
+        <td><span class="badge ${sc.cls}">${sc.name}</span></td>
+        <td>${nf(kg)} kg</td>
+        <td>$${nf(pr)}</td>
+        <td>${usd(moUSD)}</td>
+        <td>${usd(qtrUSD)}</td>
+        <td><strong>${usd(annUSD)}</strong></td>
+        <td>${lakh(annINR)}</td>
+      </tr>`;
+    }).join('');
+  }
+}
+
+/* ═══════════════════════════════════════════
+   13. COST / MONEY CALC (Panel 5)
+   ═══════════════════════════════════════════ */
+function buildCostInputs() {
+  const el = document.getElementById('cost-inputs');
+  if(!el || el.dataset.built) return;
+  el.dataset.built = '1';
+  el.innerHTML = COST_NAMES.map((n,i) =>
+    `<div class="form-label">${n}</div>
+    <div class="input-row">
+      <input type="range" id="cost${i}" min="0" max="${i===0?350000:50000}" step="1000" value="${S.costs[i]}"
+        oninput="S.costs[${i}]=+this.value;document.getElementById('cost${i}n').value=this.value;renderMoney()">
+      <input type="number" id="cost${i}n" min="0" max="${i===0?350000:50000}" step="1000" value="${S.costs[i]}" style="width:95px"
+        onchange="S.costs[${i}]=+this.value;document.getElementById('cost${i}').value=this.value;renderMoney()">
+      <span style="font-size:12px;color:var(--ink3)">₹/kg</span>
+    </div>`
+  ).join('');
+}
+
+function computeFinancialModel(ov) {
+  const o = ov || {};
+  const targetAnnualKg = (o.volKgMo ?? S.volKgMo) * (o.volMonths ?? S.volMonths);
+  const ramp = o.rampFactor ?? (S.rampFactor ?? 0.72);
+  const actualKg = Math.max(0, Math.round(targetAnnualKg * ramp));
+  const fx = o.fxRate ?? (parseFloat(document.getElementById('fx-rate')?.value) || S.fxRate || 84);
+  const volPriceUSD = o.volPrice ?? S.volPrice;
+  const priceINR = volPriceUSD * fx;
+  const costsArr = o.costs ?? S.costs;
+  const varCostPerKg = costsArr.reduce((a,b)=>a+b, 0);
+  const contribPerKg = priceINR - varCostPerKg;
+  const revINR = actualKg * priceINR;
+  const varCostINR = actualKg * varCostPerKg;
+  const contribINR = revINR - varCostINR;
+  const fixedINR = (o.fixedCost ?? S.fixedCost) * 1e5;
+  const opProfitINR = contribINR - fixedINR;
+  const beKg = contribPerKg > 0 ? Math.ceil(fixedINR / contribPerKg) : Infinity;
+  const beRevINR = isFinite(beKg) ? beKg * priceINR : Infinity;
+
+  // Working Capital & Cash-Flow Engine
+  const invDays = S.invDays ?? 25;
+  const arDays  = S.arDays ?? 45;
+  const apDays  = S.apDays ?? 15;
+  const invCash = (varCostINR / 365) * invDays;
+  const arCash  = (revINR / 365) * arDays;
+  const apOffset = ((actualKg * ((costsArr[0]||0) + (costsArr[2]||0))) / 365) * apDays;
+  const peakWC  = Math.max(0, invCash + arCash - apOffset);
+  const cashFlowAfterWC = opProfitINR - peakWC;
+
+  // Capacity check
+  const monthlyCapKg = (S.capDaily || 15) * 25;
+  const annualCapKg  = monthlyCapKg * (S.volMonths || 10);
+  const capUtilPct   = annualCapKg > 0 ? (actualKg / annualCapKg * 100) : 0;
+
+  return {
+    targetAnnualKg, ramp, actualKg, fx, volPriceUSD, priceINR, varCostPerKg,
+    contribPerKg, revINR, varCostINR, contribINR, fixedINR, opProfitINR,
+    beKg, beRevINR, invCash, arCash, apOffset, peakWC, cashFlowAfterWC,
+    monthlyCapKg, annualCapKg, capUtilPct
+  };
+}
+
+function applyFinScenario(mode) {
+  if(mode === 'base') {
+    S.volKgMo = 300; S.volMonths = 10; S.volPrice = 3600; S.rampFactor = 0.72;
+    S.costs = [125000, 40000, 13000, 17000, 10000]; S.fxRate = 84; S.fixedCost = 50;
+  } else if(mode === 'target') {
+    S.volKgMo = 300; S.volMonths = 10; S.volPrice = 3600; S.rampFactor = 1.00;
+    S.costs = [125000, 40000, 13000, 17000, 10000]; S.fxRate = 84; S.fixedCost = 50;
+  } else if(mode === 'downside') {
+    S.volKgMo = 300; S.volMonths = 10; S.volPrice = 3060; S.rampFactor = 0.60;
+    S.costs = [143750, 40000, 13000, 20000, 12000]; S.fxRate = 82; S.fixedCost = 50;
+  } else if(mode === 'upside') {
+    S.volKgMo = 300; S.volMonths = 10; S.volPrice = 3960; S.rampFactor = 0.90;
+    S.costs = [125000, 40000, 13000, 17000, 10000]; S.fxRate = 86; S.fixedCost = 50;
+  }
+  const rp = document.getElementById('ramp-pct'); if(rp) rp.value = Math.round(S.rampFactor*100);
+  const fxEl = document.getElementById('fx-rate'); if(fxEl) fxEl.value = S.fxRate;
+  S.costs.forEach((v,i)=>{
+    const r = document.getElementById('cost'+i); if(r) r.value = v;
+    const n = document.getElementById('cost'+i+'n'); if(n) n.value = v;
+  });
+  save();
+  renderAll();
+}
+
+function renderMoney() {
+  const fxEl = document.getElementById('fx-rate');
+  if(fxEl) S.fxRate = parseFloat(fxEl.value) || 84;
+  const m = computeFinancialModel();
+
+  // Validation warnings
+  const warnEl = document.getElementById('fin-warnings');
+  if(warnEl) {
+    const warns = [];
+    if(m.contribPerKg <= 0) warns.push('⚠ Negative contribution margin: variable cost exceeds selling price.');
+    if(m.actualKg > m.annualCapKg) warns.push(`⚠ Planned sales (${nf(m.actualKg)} kg) exceed annual production capacity (${nf(m.annualCapKg)} kg).`);
+    if(isFinite(m.beKg) && m.beKg > m.actualKg) warns.push(`⚠ Break-even (${nf(m.beKg)} kg) exceeds Year-1 sales (${nf(m.actualKg)} kg) — operating loss.`);
+    warnEl.innerHTML = warns.length
+      ? warns.map(w=>`<div style="font-size:12px;color:var(--red);font-weight:600;margin-top:4px">${w}</div>`).join('')
+      : `<div style="font-size:12px;color:var(--green);font-weight:600">✓ Commercial &amp; capacity checks passed (${nf(m.actualKg)} kg/yr vs ${nf(m.annualCapKg)} kg max capacity · ${m.capUtilPct.toFixed(0)}% util).</div>`;
+  }
+
+  const md = document.getElementById('margin-display');
+  if(md) md.innerHTML = `Price: <strong>₹${nf(Math.round(m.priceINR))}/kg</strong> − Variable Costs: <strong>₹${nf(m.varCostPerKg)}/kg</strong> = Contribution/kg:`;
+  const mb = document.getElementById('margin-big');
+  if(mb) { mb.textContent = (m.contribPerKg<0?'−':'') + '₹' + nf(Math.round(Math.abs(m.contribPerKg))) + '/kg'; mb.style.color = m.contribPerKg>0?'var(--green)':'var(--red)'; }
+
+  const bePct = isFinite(m.beKg) && m.actualKg > 0 ? Math.round(m.beKg/m.actualKg*100) + '% of Year-1 sales' : '—';
+  set('be-display', `Break-even: Fixed (${lakh(m.fixedINR)}) ÷ Contrib (₹${nf(Math.round(m.contribPerKg))}/kg) = ${isFinite(m.beKg)?nf(m.beKg)+' kg ('+bePct+') · Rev: '+lakh(m.beRevINR):'never — margin ≤ 0'}`);
+
+  // Stress test & Sensitivity scenarios
+  const sBase = m;
+  const sFreight = computeFinancialModel({ rampFactor: m.ramp * 0.8, costs: S.costs.map((c,i)=>i===3?c+5000:c) });
+  const sReject  = computeFinancialModel({ rampFactor: m.ramp * 0.7, costs: S.costs.map((c,i)=>i===4?c+3000:c) });
+  const scenarios = [['Base', sBase], ['Freight Shock', sFreight], ['Rejection Loss', sReject]];
+  const sb = document.getElementById('stress-body');
+  if(sb) {
+    const rows = [
+      ['Sales Volume (kg)', s => nf(s[1].actualKg)],
+      ['Revenue', s => lakh(s[1].revINR)],
+      ['Contribution', s => lakh(s[1].contribINR)],
+      ['− Fixed costs', s => lakh(s[1].fixedINR)],
+      ['= Operating Profit', s => `<b style="color:${s[1].opProfitINR<0?'var(--red)':'inherit'}">${lakh(s[1].opProfitINR)}</b>`]
+    ];
+    sb.innerHTML = rows.map(([label, fn]) =>
+      `<tr><td>${label}</td>${scenarios.map(s=>`<td>${fn(s)}</td>`).join('')}</tr>`
+    ).join('');
+
+    const worstProfit = Math.min(...scenarios.map(s=>s[1].opProfitINR));
+    set('l-prof', lakh(sBase.opProfitINR));
+    set('l-worst', lakh(worstProfit));
+    set('l-be', isFinite(m.beKg)?nf(m.beKg)+' kg':'—');
+    set('hero-op-profit', lakh(sBase.opProfitINR));
+    set('hero-be', isFinite(m.beKg)?`BE: ${nf(m.beKg)} kg/yr`:'BE: —');
+    const profEl = document.getElementById('l-prof');
+    if(profEl) { profEl.style.color = sBase.opProfitINR<0 ? 'var(--red)' : 'var(--green)'; }
+  }
+
+  renderPhase4Details(m.actualKg, m.priceINR, m.varCostPerKg, m.contribPerKg, m.fixedINR, m.beKg, m.fx, m);
+  return { margin: m.contribPerKg, fixedINR: m.fixedINR, be: m.beKg };
+}
+
+function renderPhase4Details(annualKg, priceINR, totalCost, margin, fixedINR, be, fx, modelObj) {
+  const m = modelObj || computeFinancialModel();
+  const revINR = m.revINR;
+  const totalExpINR = m.varCostINR + fixedINR;
+  const netProfit = m.opProfitINR;
+  const marginPct = revINR > 0 ? (netProfit / revINR * 100) : 0;
+  const minViableUSD = (totalCost + (annualKg > 0 ? fixedINR / annualKg : 0)) / fx;
+  const workingCap = m.peakWC;
+
+  // 1. Live Profitability & Cash-Flow KPIs
+  const kpiEl = document.getElementById('fin-kpis');
+  if(kpiEl) {
+    kpiEl.innerHTML = `
+      <div class="kpi"><div class="kpi-label">Annual Revenue (${nf(annualKg)} kg)</div><div class="kpi-val gold">${lakh(revINR)}</div><div class="kpi-sub">${usd(annualKg * m.volPriceUSD)} · ${(m.ramp*100).toFixed(0)}% ramp</div></div>
+      <div class="kpi"><div class="kpi-label">Contribution Margin</div><div class="kpi-val">${lakh(m.contribINR)}</div><div class="kpi-sub">Var Cost: ${lakh(m.varCostINR)}</div></div>
+      <div class="kpi"><div class="kpi-label">Operating Profit</div><div class="kpi-val ${netProfit>=0?'green':'red'}">${lakh(netProfit)}</div><div class="kpi-sub">${marginPct.toFixed(1)}% op. margin</div></div>
+      <div class="kpi"><div class="kpi-label">Indicative Peak WC (Est.)</div><div class="kpi-val gold">${lakh(workingCap)}</div><div class="kpi-sub">Est. (Inv ${S.invDays||25}d + AR ${S.arDays||45}d − AP ${S.apDays||15}d)</div></div>
+      <div class="kpi"><div class="kpi-label">Net Cash Flow (Yr-1)</div><div class="kpi-val ${m.cashFlowAfterWC>=0?'green':'red'}">${lakh(m.cashFlowAfterWC)}</div><div class="kpi-sub">Min Price: $${nf(minViableUSD)}/kg</div></div>
+    `;
+  }
+
+  // 2. Cost Breakdown Chart
+  const cbEl = document.getElementById('cost-breakdown-chart');
+  if(cbEl) {
+    const colors = ['var(--gold)', 'var(--silver)', 'var(--green)', 'var(--amber)', 'var(--red)'];
+    cbEl.innerHTML = COST_NAMES.map((n,i) => {
+      const val = S.costs[i] || 0;
+      const p = totalCost > 0 ? (val / totalCost * 100) : 0;
+      return `<div class="hbar-row" style="grid-template-columns:165px 1fr 95px">
+        <div class="hbar-label">${n.replace(' (₹/kg)','')}</div>
+        <div class="hbar-track"><div class="hbar-fill" style="width:${p.toFixed(1)}%;background:${colors[i%colors.length]}"></div></div>
+        <div class="hbar-val">₹${nf(val)} <span style="font-size:10px;color:var(--ink3)">(${p.toFixed(0)}%)</span></div>
+      </div>`;
+    }).join('');
+  }
+
+  // 3. FOB / CIF / Landed Cost & Domestic Comparison
+  const lcEl = document.getElementById('landed-cost-box');
+  if(lcEl) {
+    const domPrice = parseFloat(document.getElementById('dom-price')?.value) || 240000;
+    const freightKg = S.costs[3] || 1500;
+    const fobINR = priceINR - freightKg;
+    const cifINR = priceINR;
+    const ranked = calcScores();
+    const winMkt = MARKETS[ranked[0].k];
+    const tariffRate = ranked[0].k === 'DE' ? 0.025 : ranked[0].k === 'UK' ? 0.02 : ranked[0].k === 'US' ? 0.15 : 0;
+    const landedINR = cifINR * (1 + tariffRate);
+    const ordKg = S.ordSize || 50;
+    lcEl.innerHTML = `
+      <div class="card-title"><h3>FOB · CIF · Landed Cost &amp; Unit Economics</h3></div>
+      <div style="font-size:13px;color:var(--ink2);line-height:1.8">
+        <div><strong>Cost per gram:</strong> ₹${(totalCost/1000).toFixed(1)}/g &nbsp;|&nbsp; <strong>Per piece (15g):</strong> ₹${nf(totalCost*0.015)}</div>
+        <div><strong>Per kg:</strong> ₹${nf(totalCost)}/kg &nbsp;|&nbsp; <strong>Per shipment (${ordKg} kg):</strong> ${lakh(totalCost*ordKg)}</div>
+        <hr class="section-divider" style="margin:10px 0">
+        <div><strong>FOB Price:</strong> ₹${nf(fobINR)}/kg (${usd(fobINR/fx)})</div>
+        <div><strong>CIF Price:</strong> ₹${nf(cifINR)}/kg (${usd(cifINR/fx)})</div>
+        <div><strong>Est. Landed in ${winMkt.flag} ${winMkt.name} (${(tariffRate*100).toFixed(1)}% duty):</strong> <strong style="color:var(--gold2)">₹${nf(landedINR)}/kg</strong></div>
+        <div style="margin-top:6px"><strong>Export vs Domestic (₹${nf(domPrice)}/kg):</strong> <span class="badge ${priceINR>=domPrice?'green':'amber'}">${priceINR>=domPrice?'+':''}${(((priceINR-domPrice)/domPrice)*100).toFixed(1)}% export premium</span></div>
+      </div>
+    `;
+  }
+
+  // 4. Category Profitability Table
+  const catBody = document.getElementById('cat-profit-body');
+  if(catBody && S.cats) {
+    const totShare = S.cats.reduce((a,c)=>a+c.share,0) || 1;
+    catBody.innerHTML = S.cats.map(c => {
+      const kg = annualKg * (c.share / totShare);
+      const rev = kg * c.price * fx;
+      const prof = kg * ((c.price * fx) - totalCost) - (fixedINR * (c.share / totShare));
+      return `<tr>
+        <td>${c.name}</td>
+        <td>${nf(kg)} kg</td>
+        <td>$${nf(c.price)}</td>
+        <td>${lakh(rev)}</td>
+        <td style="color:${prof>=0?'var(--green)':'var(--red)'}"><strong>${lakh(prof)}</strong></td>
+      </tr>`;
+    }).join('');
+  }
+
+  // 5. Market-Wise Profitability Table
+  const mktBody = document.getElementById('mkt-profit-body');
+  if(mktBody) {
+    const tariffs = { TH:0, HK:0, DE:0.025, UK:0.02, US:0.15 };
+    mktBody.innerHTML = Object.entries(MARKETS).map(([k,m]) => {
+      const t = tariffs[k] || 0;
+      const netPriceINR = priceINR * (1 - t);
+      const mgn = netPriceINR - totalCost;
+      const prof = (annualKg * mgn) - fixedINR;
+      return `<tr>
+        <td>${m.flag} ${m.name}</td>
+        <td>${(t*100).toFixed(1)}%</td>
+        <td>₹${nf(mgn)}</td>
+        <td style="color:${prof>=0?'var(--green)':'var(--red)'}"><strong>${lakh(prof)}</strong></td>
+      </tr>`;
+    }).join('');
+  }
+
+  // 6. Interactive Risk Simulator (Best / Base / Worst)
+  const rSilver = (S.riskSilver ?? 15) / 100;
+  const rFreight = (S.riskFreight ?? 30) / 100;
+  const rDemand = (S.riskDemand ?? 25) / 100;
+  const rFx = S.riskFx ?? 3;
+
+  const bestVol = annualKg * 1.15;
+  const bestPriceINR = S.volPrice * (fx + rFx);
+  const bestCost = totalCost * 0.95;
+  const bestProf = bestVol * (bestPriceINR - bestCost) - fixedINR;
+
+  const baseProf = netProfit;
+
+  const worstVol = annualKg * (1 - rDemand);
+  const worstPriceINR = S.volPrice * Math.max(60, fx - rFx);
+  const worstCost = totalCost + (S.costs[0] * rSilver) + (S.costs[3] * rFreight);
+  const worstProf = worstVol * (worstPriceINR - worstCost) - fixedINR;
+
+  const simBody = document.getElementById('risk-sim-body');
+  if(simBody) {
+    simBody.innerHTML = `
+      <tr><td>Volume (kg)</td><td>${nf(bestVol)}</td><td>${nf(annualKg)}</td><td>${nf(worstVol)}</td></tr>
+      <tr><td>Price (₹/kg)</td><td>₹${nf(bestPriceINR)}</td><td>₹${nf(priceINR)}</td><td>₹${nf(worstPriceINR)}</td></tr>
+      <tr><td>Cost (₹/kg)</td><td>₹${nf(bestCost)}</td><td>₹${nf(totalCost)}</td><td>₹${nf(worstCost)}</td></tr>
+      <tr><td><strong>Operating Profit</strong></td>
+        <td style="color:var(--green)"><strong>${lakh(bestProf)}</strong></td>
+        <td style="color:${baseProf>=0?'var(--gold2)':'var(--red)'}"><strong>${lakh(baseProf)}</strong></td>
+        <td style="color:${worstProf>=0?'var(--amber)':'var(--red)'}"><strong>${lakh(worstProf)}</strong></td>
+      </tr>
+    `;
+  }
+
+  const simChart = document.getElementById('risk-sim-chart');
+  if(simChart) {
+    const maxP = Math.max(Math.abs(bestProf), Math.abs(baseProf), Math.abs(worstProf), 1);
+    const bars = [
+      { label:'Best Case', val:bestProf, color:'var(--green)' },
+      { label:'Base Case', val:baseProf, color:'var(--gold)' },
+      { label:'Worst Case', val:worstProf, color: worstProf>=0?'var(--amber)':'var(--red)' }
+    ];
+    simChart.innerHTML = bars.map(b =>
+      `<div class="hbar-row" style="grid-template-columns:90px 1fr 90px">
+        <div class="hbar-label">${b.label}</div>
+        <div class="hbar-track"><div class="hbar-fill" style="width:${Math.max(4,Math.abs(b.val)/maxP*100).toFixed(1)}%;background:${b.color}"></div></div>
+        <div class="hbar-val" style="color:${b.val<0?'var(--red)':'var(--ink)'}">${lakh(b.val)}</div>
+      </div>`
+    ).join('');
+  }
+
+  renderBreakEvenSVG(annualKg, priceINR, totalCost, fixedINR, be);
+}
+
+function renderBreakEvenSVG(annualKg, priceINR, totalCost, fixedINR, be) {
+  const el = document.getElementById('breakeven-svg');
+  if(!el) return;
+  const maxKg = Math.max(annualKg * 1.35, isFinite(be) ? be * 1.4 : 4000, 1000);
+  const maxRev = maxKg * priceINR;
+  const W=380, H=155, padL=44, padR=18, padT=16, padB=24;
+  const x = kg => padL + (kg/maxKg)*(W-padL-padR);
+  const y = rs => padT + (1 - rs/maxRev)*(H-padT-padB);
+  const beX = isFinite(be) && be <= maxKg ? x(be) : null;
+  const beY = isFinite(be) && be <= maxKg ? y(be*priceINR) : null;
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block">
+    <line x1="${padL}" y1="${H-padB}" x2="${W-padR}" y2="${H-padB}" stroke="#333" stroke-width="1"/>
+    <line x1="${padL}" y1="${padT}" x2="${padL}" y2="${H-padB}" stroke="#333" stroke-width="1"/>
+    <line x1="${x(0).toFixed(1)}" y1="${y(0).toFixed(1)}" x2="${x(maxKg).toFixed(1)}" y2="${y(maxRev).toFixed(1)}" stroke="#4caf7d" stroke-width="2.2"/>
+    <line x1="${x(0).toFixed(1)}" y1="${y(fixedINR).toFixed(1)}" x2="${x(maxKg).toFixed(1)}" y2="${y(fixedINR + maxKg*totalCost).toFixed(1)}" stroke="#e05252" stroke-width="2" stroke-dasharray="4 3"/>
+    ${beX ? `<circle cx="${beX.toFixed(1)}" cy="${beY.toFixed(1)}" r="4.5" fill="#e8c96a" stroke="#0f0f0f" stroke-width="1.5"/>
+      <text x="${beX.toFixed(1)}" y="${(beY-8).toFixed(1)}" text-anchor="middle" fill="#e8c96a" font-size="8.5" font-weight="700">BE: ${nf(be)} kg</text>` : ''}
+    <text x="${W-padR}" y="${padT+8}" text-anchor="end" fill="#4caf7d" font-size="8.5" font-weight="700">Revenue</text>
+    <text x="${W-padR}" y="${padT+20}" text-anchor="end" fill="#e05252" font-size="8.5" font-weight="700">Total Cost</text>
+    <text x="${W/2}" y="${H-5}" text-anchor="middle" fill="#7a776f" font-size="8.5">Export Volume (kg)</text>
+  </svg>`;
+}
+
+/* ═══════════════════════════════════════════
+   14. ACCESS (Panel 6)
+   ═══════════════════════════════════════════ */
+function buildAccessButtons() {
+  const el = document.getElementById('access-mkt-btns');
+  if(!el || el.dataset.built) return;
+  el.dataset.built = '1';
+  el.innerHTML = ACCESS_MARKETS.map(k =>
+    `<button class="btn ${k===S.selMarket?'btn-gold':'btn-outline'}" data-m="${k}" onclick="selectAccessMarket('${k}')">${MARKETS[k].flag} ${MARKETS[k].name}</button>`
+  ).join('');
+}
+
+function selectAccessMarket(k) {
+  S.selMarket = k;
+  document.querySelectorAll('#access-mkt-btns button').forEach(b => {
+    b.className = 'btn ' + (b.dataset.m === k ? 'btn-gold' : 'btn-outline');
+  });
+  renderAccessDetail();
+}
+
+function renderAccessDetail() {
+  const m = MARKETS[S.selMarket];
+  if(!m) return;
+  const el = document.getElementById('access-detail-box');
+  if(!el) return;
+    const tagCls = S.selMarket==='US' ? 'red' : S.selMarket==='TH' ? 'green' : 'gold';
+    const riskCardClass = S.selMarket==='US' ? 'red-accent' : S.selMarket==='TH' ? 'green-accent' : 'amber-accent';
+    const riskTextColor = S.selMarket==='US' ? 'var(--red)' : S.selMarket==='TH' ? 'var(--green)' : 'var(--amber)';
+  el.innerHTML = `
+    <div class="card-title"><h3>${m.flag} ${m.name} — Market Access</h3></div>
+    <div style="margin-bottom:12px">
+      <div class="form-label">Tariff (India → ${m.name})</div>
+      <div style="font-size:14px;color:var(--ink2);padding:10px;background:var(--bg3);border-radius:var(--radius-sm)">${m.tariffNote}</div>
+    </div>
+    <div style="margin-bottom:12px">
+      <div class="form-label">Non-Tariff Measures (NTMs) — ${m.ntm} identified</div>
+      <ul style="margin:0;padding-left:20px;font-size:13px;color:var(--ink2)">
+        ${m.ntmList.map(n=>`<li style="margin-bottom:4px">${n}</li>`).join('')}
+      </ul>
+    </div>
+    <div class="card ${riskCardClass}" style="padding:10px 14px;font-size:13px;color:${riskTextColor}">
+      ⚠ ${m.riskNote}
+    </div>
+  `;
+}
+
+function buildReadinessChecklist() {
+  const el = document.getElementById('readiness-chk');
+  if(!el || el.dataset.built) return;
+  el.dataset.built = '1';
+  el.innerHTML = READINESS_ITEMS.map((item,i) => {
+    const tagCls = item.type==='Mandatory' ? 'red' : item.type==='Conditional' ? 'amber' : 'silver';
+    return `<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--border)">
+      <div style="display:flex;align-items:center;gap:10px">
+        <input type="checkbox" id="chk${i}" ${S.checklist[i]?'checked':''} style="width:18px;height:18px;accent-color:var(--gold);cursor:pointer"
+          onchange="S.checklist[${i}]=this.checked;renderReadiness()">
+        <label for="chk${i}" style="font-size:13px;color:var(--ink2);cursor:pointer">${item.text}</label>
+      </div>
+      <span class="badge ${tagCls}" style="font-size:10px;flex:none">${item.type}</span>
+    </div>`;
+  }).join('');
+}
+
+function renderReadiness() {
+  const done = READINESS_ITEMS.filter((_,i)=>S.checklist[i]).length;
+  const pct2 = Math.round(done/READINESS_ITEMS.length*100);
+  set('ready-txt', pct2 + '%');
+  const bar = document.getElementById('ready-bar');
+  if(bar) { bar.style.width = pct2 + '%'; bar.style.background = pct2<40?'var(--red)':pct2<80?'var(--amber)':'var(--green)'; }
+  set('l-ready', pct2 + '%');
+
+  const statusBadge = document.getElementById('ready-status-badge');
+  if(statusBadge) {
+    if(pct2 < 40) { statusBadge.textContent = 'Not Ready'; statusBadge.className = 'badge red'; }
+    else if(pct2 < 80) { statusBadge.textContent = 'Partial Readiness'; statusBadge.className = 'badge amber'; }
+    else { statusBadge.textContent = 'Shipment Ready ★'; statusBadge.className = 'badge green'; }
+  }
+
+  const missingMandatory = READINESS_ITEMS.filter((item,i) => item.type==='Mandatory' && !S.checklist[i]);
+  const evalEl = document.getElementById('readiness-evaluation');
+  if(evalEl) {
+    if(missingMandatory.length === 0 && pct2 >= 80) {
+      evalEl.innerHTML = `<strong style="color:var(--green)">✓ All mandatory export documents &amp; registrations complete.</strong> Verify destination-specific NTM filings with your customs broker before dispatch.`;
+    } else {
+      evalEl.innerHTML = `
+        <div style="margin-bottom:6px"><strong style="color:var(--amber)">⚠ ${missingMandatory.length} Mandatory Requirement(s) Missing:</strong></div>
+        <ul style="margin:0;padding-left:18px;color:var(--ink3)">
+          ${missingMandatory.slice(0,4).map(m=>`<li>${m.text}</li>`).join('')}
+          ${missingMandatory.length>4?`<li>...and ${missingMandatory.length-4} more</li>`:''}
+        </ul>
+        <div style="margin-top:8px;color:var(--ink2)"><strong>Action:</strong> Complete mandatory IEC, ICEGATE Shipping Bill, BIS Hallmarking, and Buyer Contract before booking air cargo.</div>
+      `;
+    }
+  }
+}
+
+/* ═══════════════════════════════════════════
+   15. LIVE LABEL UPDATE
+   ═══════════════════════════════════════════ */
+function renderLabel() {
+  const ranked = calcScores();
+  const best = ranked[0];
+  const m = MARKETS[best.k];
+  const rca = S.rcaProd / S.rcaWorld;
+  const uvPrem = (S.uvIndia / UV_WORLD).toFixed(1);
+  const annualKg = S.volKgMo * S.volMonths;
+  const revUSD = annualKg * S.volPrice;
+
+  set('l-mkt', m.flag + ' ' + m.name);
+  set('l-edge', rca.toFixed(1) + ' · ' + uvPrem + '×');
+  set('l-vol', nf(annualKg) + ' kg/yr');
+  set('l-rev', usd(revUSD));
+}
+
+/* ═══════════════════════════════════════════
+   16. MASTER RENDER
+   ═══════════════════════════════════════════ */
+function renderAll() {
+  save();
+  renderTrendChart();
+  renderBalanceChart();
+  renderDestChart();
+  renderExportersTable();
+  renderRCA();
+  buildWeightControls();
+  renderScorecard();
+  renderPhase2Map();
+  renderDemandCompChart();
+  renderCompetitorCompChart();
+  renderRobustness();
+  renderVolume();
+  renderMoney();
+  buildCostInputs();
+  buildAccessButtons();
+  buildReadinessChecklist();
+  renderAccessDetail();
+  renderReadiness();
+  renderLabel();
+  renderExecutive();
+}
+
+/* ═══════════════════════════════════════════
+   17. PHASE 6: EXECUTIVE DASHBOARD & REPORTS
+   ═══════════════════════════════════════════ */
+function renderExecutive() {
+  const rca = S.rcaProd / S.rcaWorld;
+  const uvPrem = S.uvIndia / UV_WORLD;
+  const ranked = calcScores();
+  const primary = ranked[0];
+  const backup = ranked[1];
+  const annualKg = S.volKgMo * S.volMonths;
+  const revUSD = annualKg * S.volPrice;
+  const fx = S.fxRate || 84;
+  const priceINR = Math.round(S.volPrice * fx / 100) * 100;
+  const totalCost = S.costs.reduce((a,b)=>a+b,0);
+  const margin = priceINR - totalCost;
+  const fixedINR = S.fixedCost * 1e5;
+  const netProfit = (annualKg * margin) - fixedINR;
+  const revINR = annualKg * priceINR;
+  const netMarginPct = revINR > 0 ? (netProfit / revINR * 100) : 0;
+  const be = margin > 0 ? Math.ceil(fixedINR / margin) : Infinity;
+
+  const rSilver = (S.riskSilver ?? 15) / 100;
+  const rFreight = (S.riskFreight ?? 30) / 100;
+  const rDemand = (S.riskDemand ?? 25) / 100;
+  const rFx = S.riskFx ?? 3;
+  const worstVol = annualKg * (1 - rDemand);
+  const worstPriceINR = S.volPrice * Math.max(60, fx - rFx);
+  const worstCost = totalCost + (S.costs[0] * rSilver) + (S.costs[3] * rFreight);
+  const worstProf = worstVol * (worstPriceINR - worstCost) - fixedINR;
+
+  const doneChk = READINESS_ITEMS.filter((_,i)=>S.checklist[i]).length;
+  const readyPct = Math.round(doneChk / READINESS_ITEMS.length * 100);
+
+  // Executive KPIs
+  const kpiEl = document.getElementById('exec-kpis');
+  if(kpiEl) {
+    kpiEl.innerHTML = `
+      <div class="kpi"><div class="kpi-label">India RCA · UV</div><div class="kpi-val gold">${rca.toFixed(1)} · ${uvPrem.toFixed(1)}×</div><div class="kpi-sub">HS 711311 (#2 World)</div></div>
+      <div class="kpi"><div class="kpi-label">Primary Market</div><div class="kpi-val green">${primary.flag} ${primary.name}</div><div class="kpi-sub">Score ${primary.sc.toFixed(2)}/5 · Backup: ${backup.name}</div></div>
+      <div class="kpi"><div class="kpi-label">Export Volume</div><div class="kpi-val">${nf(annualKg)} kg</div><div class="kpi-sub">${usd(revUSD)} / yr</div></div>
+      <div class="kpi"><div class="kpi-label">Net Profit (Base)</div><div class="kpi-val ${netProfit>=0?'green':'red'}">${lakh(netProfit)}</div><div class="kpi-sub">${netMarginPct.toFixed(1)}% net margin</div></div>
+      <div class="kpi"><div class="kpi-label">Worst-Case Profit</div><div class="kpi-val ${worstProf>=0?'amber':'red'}">${lakh(worstProf)}</div><div class="kpi-sub">Break-even: ${isFinite(be)?nf(be)+' kg':'—'}</div></div>
+      <div class="kpi"><div class="kpi-label">Export Readiness</div><div class="kpi-val ${readyPct>=80?'green':readyPct>=40?'amber':'red'}">${readyPct}%</div><div class="kpi-sub">${doneChk}/${READINESS_ITEMS.length} checks</div></div>
+    `;
+  }
+
+  // Feasibility Score (0-100)
+  const mktScore25 = (primary.sc / 5) * 25;
+  const finScore30 = netProfit > 0 ? Math.min(30, 15 + (netMarginPct / 2)) : 0;
+  const riskScore25 = worstProf > 0 ? 25 : worstProf > -fixedINR*0.5 ? 12 : 0;
+  const compScore20 = (readyPct / 100) * 20;
+  const totalFeas = Math.round(mktScore25 + finScore30 + riskScore25 + compScore20);
+  const feasVerdict = totalFeas >= 75 ? 'HIGHLY FEASIBLE ★' : totalFeas >= 50 ? 'MODERATELY FEASIBLE' : 'HIGH RISK — ACTION REQUIRED';
+  const feasCls = totalFeas >= 75 ? 'green' : totalFeas >= 50 ? 'amber' : 'red';
+
+  const feasEl = document.getElementById('exec-feasibility-card');
+  if(feasEl) {
+    feasEl.innerHTML = `
+      <div class="card-title"><h3>Overall Export Feasibility Score</h3><p>Weighted across Market (25), Financials (30), Risk Resilience (25) &amp; Readiness (20).</p></div>
+      <div style="display:flex;align-items:baseline;gap:14px;margin:10px 0">
+        <div style="font-size:44px;font-weight:800;color:var(--${feasCls})">${totalFeas}<span style="font-size:18px;color:var(--ink3)">/100</span></div>
+        <span class="badge ${feasCls}">${feasVerdict}</span>
+      </div>
+      <div class="hbar-row"><div class="hbar-label">Market Score</div><div class="hbar-track"><div class="hbar-fill" style="width:${(mktScore25/25*100).toFixed(0)}%;background:var(--gold)"></div></div><div class="hbar-val">${mktScore25.toFixed(1)}/25</div></div>
+      <div class="hbar-row"><div class="hbar-label">Financial Viability</div><div class="hbar-track"><div class="hbar-fill" style="width:${(finScore30/30*100).toFixed(0)}%;background:var(--green)"></div></div><div class="hbar-val">${finScore30.toFixed(1)}/30</div></div>
+      <div class="hbar-row"><div class="hbar-label">Risk Resilience</div><div class="hbar-track"><div class="hbar-fill" style="width:${(riskScore25/25*100).toFixed(0)}%;background:var(--amber)"></div></div><div class="hbar-val">${riskScore25.toFixed(1)}/25</div></div>
+      <div class="hbar-row"><div class="hbar-label">Compliance</div><div class="hbar-track"><div class="hbar-fill" style="width:${(compScore20/20*100).toFixed(0)}%;background:var(--silver)"></div></div><div class="hbar-val">${compScore20.toFixed(1)}/20</div></div>
+    `;
+  }
+
+  // Automatic Weakness & Strategic Recommendation Engine
+  const weaknesses = [];
+  if(readyPct < 80) weaknesses.push(`Compliance readiness is at ${readyPct}% — complete mandatory IEC, BIS Hallmarking & ICEGATE filings before dispatch.`);
+  if(worstProf < 0) weaknesses.push(`Worst-case stress test shows a loss of ${lakh(worstProf)} — hedge silver/FX or increase unit price.`);
+  if(primary.k === 'TH') weaknesses.push(`Thailand is also India's #3 rival by ESI (47.6) — differentiate on 925 artisan craftsmanship, not price.`);
+  if(annualKg > (S.capDaily||15)*5*((S.capUtil||80)/100)*4.33*S.volMonths) weaknesses.push(`Planned volume (${nf(annualKg)} kg) exceeds current workshop capacity.`);
+  if(weaknesses.length === 0) weaknesses.push(`No critical red flags detected. Maintain ${backup.name} as Plan B to mitigate destination concentration.`);
+
+  const weakEl = document.getElementById('exec-weakness-card');
+  if(weakEl) {
+    weakEl.innerHTML = `
+      <div class="card-title"><h3>Identified Weaknesses &amp; Strategic Actions</h3><p>Auto-generated from your live model inputs.</p></div>
+      <ul style="margin:0;padding-left:18px;font-size:13px;color:var(--ink2);line-height:1.7">
+        ${weaknesses.map(w=>`<li style="margin-bottom:6px">${w}</li>`).join('')}
+      </ul>
+      <div class="source-note" style="margin-top:12px"><span>Strategic Verdict:</span> Target <strong>${primary.name}</strong> (${MARKETS[primary.k].tariff} MFN) with <strong>${backup.name}</strong> as backup; price at <strong>$${nf(S.volPrice)}/kg</strong> to capture India's craftsmanship premium.</div>
+    `;
+  }
+
+  // Cross-Module Summary Table
+  const sumBody = document.getElementById('exec-summary-body');
+  if(sumBody) {
+    sumBody.innerHTML = `
+      <tr><td>1. Product &amp; Code</td><td>HS 711311 (Silver Jewellery)</td><td>$1.36B India Exports (#2)</td><td><span class="badge green">Verified</span></td></tr>
+      <tr><td>2. Competitive Edge</td><td>RCA &amp; Unit Value Premium</td><td>RCA ${rca.toFixed(1)} · ${uvPrem.toFixed(1)}× World UV</td><td><span class="badge gold">Strong Edge</span></td></tr>
+      <tr><td>3. Market Selection</td><td>Top Scored Destination</td><td>${primary.flag} ${primary.name} (${primary.sc.toFixed(2)}/5)</td><td><span class="badge green">Primary ★</span></td></tr>
+      <tr><td>4. Volume &amp; Revenue</td><td>Annual Export Plan</td><td>${nf(annualKg)} kg · ${usd(revUSD)}</td><td><span class="badge gold">Forecasted</span></td></tr>
+      <tr><td>5. Financials &amp; Risk</td><td>Base Profit / Worst Case</td><td>${lakh(netProfit)} / ${lakh(worstProf)}</td><td><span class="badge ${worstProf>=0?'green':'amber'}">${worstProf>=0?'Resilient':'Monitor Risk'}</span></td></tr>
+      <tr><td>6. Compliance</td><td>Export Readiness Score</td><td>${readyPct}% (${doneChk}/${READINESS_ITEMS.length})</td><td><span class="badge ${readyPct>=80?'green':'red'}">${readyPct>=80?'Ready':'Action Needed'}</span></td></tr>
+    `;
+  }
+
+  renderExecWaterfallSVG(revINR, annualKg*totalCost, fixedINR, netProfit);
+}
+
+function renderExecWaterfallSVG(revINR, varINR, fixedINR, netProf) {
+  const el = document.getElementById('exec-waterfall-svg');
+  if(!el) return;
+  const items = [
+    { label:'Gross Revenue', val: revINR/1e5, color:'#c9a84c' },
+    { label:'− Variable Costs', val: -varINR/1e5, color:'#e05252' },
+    { label:'− Fixed Costs', val: -fixedINR/1e5, color:'#f0a830' },
+    { label:'= Operating Profit', val: netProf/1e5, color: netProf>=0?'#4caf7d':'#e05252' }
+  ];
+  const maxV = Math.max(revINR/1e5, 1);
+  el.innerHTML = items.map(it =>
+    `<div class="hbar-row" style="grid-template-columns:135px 1fr 95px">
+      <div class="hbar-label">${it.label}</div>
+      <div class="hbar-track"><div class="hbar-fill" style="width:${Math.min(100,Math.max(3,Math.abs(it.val)/maxV*100)).toFixed(1)}%;background:${it.color}"></div></div>
+      <div class="hbar-val" style="color:${it.val<0?'var(--red)':'var(--ink)'}">${it.val<0?'−':''}₹${Math.abs(it.val).toFixed(1)}L</div>
+    </div>`
+  ).join('');
+}
+
+function downloadCSV(type) {
+  let csv = '';
+  let filename = 'silver_export_report.csv';
+  if(type === 'markets') {
+    filename = 'market_scorecard_hs711311.csv';
+    csv = 'Market,Imports_2025_USD_M,Growth_5Yr_Pct,Unit_Value_USD_Kg,MFN_Tariff,NTMs,Route_Score,Weighted_Score\n';
+    calcScores().forEach(r => {
+      const m = MARKETS[r.k];
+      csv += `"${m.name}",${m.imp},${m.g5},${m.uv||'N/A'},"${m.tariff}",${m.ntm},${m.route},${r.sc.toFixed(2)}\n`;
+    });
+  } else if(type === 'financials') {
+    filename = 'financial_costing_hs711311.csv';
+    const m = computeFinancialModel();
+    csv = 'Metric,Value\n';
+    COST_NAMES.forEach((n,i) => { csv += `"${n}",${S.costs[i]}\n`; });
+    csv += `"Total_Variable_Cost_INR_Per_Kg",${m.varCostPerKg}\n`;
+    csv += `"Selling_Price_USD_Per_Kg",${m.volPriceUSD}\n`;
+    csv += `"FX_Rate_INR_Per_USD",${m.fx}\n`;
+    csv += `"Selling_Price_INR_Per_Kg",${Math.round(m.priceINR)}\n`;
+    csv += `"Contribution_INR_Per_Kg",${Math.round(m.contribPerKg)}\n`;
+    csv += `"Target_Annual_Volume_Kg",${m.targetAnnualKg}\n`;
+    csv += `"Year1_Ramp_Up_Pct",${(m.ramp*100).toFixed(1)}\n`;
+    csv += `"Year1_Forecast_Sales_Volume_Kg",${m.actualKg}\n`;
+    csv += `"Annual_Revenue_INR",${Math.round(m.revINR)}\n`;
+    csv += `"Total_Variable_Costs_INR",${Math.round(m.varCostINR)}\n`;
+    csv += `"Total_Contribution_INR",${Math.round(m.contribINR)}\n`;
+    csv += `"Fixed_Operating_Costs_INR",${Math.round(m.fixedINR)}\n`;
+    csv += `"Operating_Profit_INR",${Math.round(m.opProfitINR)}\n`;
+    csv += `"Break_Even_Volume_Kg",${isFinite(m.beKg)?m.beKg:'N/A'}\n`;
+    csv += `"Break_Even_Revenue_INR",${isFinite(m.beRevINR)?Math.round(m.beRevINR):'N/A'}\n`;
+    csv += `"Indicative_Peak_Working_Capital_INR",${Math.round(m.peakWC)}\n`;
+  } else if(type === 'compliance') {
+    filename = 'export_compliance_checklist_hs711311.csv';
+    csv = 'Requirement,Type,Completed\n';
+    READINESS_ITEMS.forEach((item,i) => {
+      csv += `"${item.text}","${item.type}",${S.checklist[i]?'Yes':'No'}\n`;
+    });
+  }
+  const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = filename;
+  a.click();
+}
+
+function downloadExecutiveReport() {
+  window.print();
+}
+
+function resetAll() {
+  S = JSON.parse(JSON.stringify(DEFAULTS));
+  try { localStorage.removeItem('silvex'); } catch(e) {}
+  // Re-sync all sliders/inputs
+  const fields = [
+    ['rca-prod', 'rcaProd'], ['rca-world', 'rcaWorld'], ['uv-india', 'uvIndia'],
+    ['vol-kg-mo', 'volKgMo'], ['vol-months', 'volMonths'], ['vol-price', 'volPrice'],
+    ['td-share', 'tdShare'], ['fixed-cost', 'fixedCost']
+  ];
+  fields.forEach(([id, key]) => {
+    const r = document.getElementById(id), n = document.getElementById(id+'-n');
+    if(r) r.value = S[key];
+    if(n) n.value = S[key];
+  });
+  CRITERIA.forEach((_,i) => {
+    const r = document.getElementById('w'+i);
+    if(r) r.value = S.weights[i];
+  });
+  S.costs.forEach((v,i) => {
+    const r = document.getElementById('cost'+i), n = document.getElementById('cost'+i+'n');
+    if(r) r.value = v;
+    if(n) n.value = v;
+  });
+  const fx = document.getElementById('fx-rate');
+  if(fx) fx.value = S.fxRate;
+  // Rebuild dynamic sections
+  ['weight-controls','cost-inputs','access-mkt-btns','readiness-chk'].forEach(id => {
+    const el = document.getElementById(id);
+    if(el) { el.innerHTML = ''; delete el.dataset.built; }
+  });
+  renderAll();
+}
+
+// Initial render
+renderAll();
+</script>
+</body>
+</html>
